@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-11-23",
   "period": 5,
   "pool": [
     {
       "ticker": "SCHD",
       "label": "배당 ETF",
-      "ret": 44.6,
-      "cagr": 7.7,
+      "ret": 37.8,
+      "cagr": 6.6,
       "choices": [
-        20,
-        80,
+        15,
+        70,
         40
       ],
       "answer": 2
@@ -17,8 +17,8 @@
     {
       "ticker": "MCD",
       "label": "맥도날드",
-      "ret": 6.6,
-      "cagr": 1.3,
+      "ret": 3.2,
+      "cagr": 0.6,
       "choices": [
         0,
         5,
@@ -29,43 +29,43 @@
     {
       "ticker": "TSLA",
       "label": "테슬라",
-      "ret": 51.9,
-      "cagr": 8.7,
+      "ret": 31.3,
+      "cagr": 5.6,
       "choices": [
-        50,
-        100,
-        25
+        30,
+        60,
+        15
       ],
       "answer": 0
     },
     {
       "ticker": "SOXL",
       "label": "반도체 3배 ETF",
-      "ret": 44.6,
-      "cagr": 7.7,
+      "ret": 22,
+      "cagr": 4.1,
       "choices": [
-        80,
-        20,
-        40
+        40,
+        10,
+        20
       ],
       "answer": 2
     },
     {
       "ticker": "BA",
       "label": "보잉",
-      "ret": -11.6,
-      "cagr": -2.5,
+      "ret": -17.7,
+      "cagr": -3.8,
       "choices": [
+        -30,
         -20,
-        -10,
-        -5
+        -10
       ],
       "answer": 1
     },
     {
       "ticker": "KO",
       "label": "코카콜라",
-      "ret": 57.5,
+      "ret": 57.2,
       "cagr": 9.5,
       "choices": [
         25,
@@ -77,8 +77,8 @@
     {
       "ticker": "COST",
       "label": "코스트코",
-      "ret": 62.4,
-      "cagr": 10.2,
+      "ret": 63.4,
+      "cagr": 10.3,
       "choices": [
         60,
         30,
@@ -89,71 +89,71 @@
     {
       "ticker": "META",
       "label": "메타",
-      "ret": 94.8,
-      "cagr": 14.3,
+      "ret": 74,
+      "cagr": 11.7,
       "choices": [
-        90,
-        175,
-        40
+        70,
+        125,
+        30
       ],
       "answer": 0
     },
     {
       "ticker": "QQQ",
       "label": "나스닥100 ETF",
-      "ret": 55,
-      "cagr": 9.2,
+      "ret": 45.1,
+      "cagr": 7.7,
       "choices": [
-        100,
-        25,
-        60
+        80,
+        20,
+        50
       ],
       "answer": 2
     },
     {
       "ticker": "AMZN",
       "label": "아마존",
-      "ret": 57.3,
-      "cagr": 9.5,
+      "ret": 52.9,
+      "cagr": 8.9,
       "choices": [
         25,
         100,
-        60
+        50
       ],
       "answer": 2
     },
     {
       "ticker": "GOOGL",
       "label": "알파벳(구글)",
-      "ret": 76.6,
-      "cagr": 12.1,
+      "ret": 70.7,
+      "cagr": 11.3,
       "choices": [
-        80,
+        70,
         30,
-        150
+        125
       ],
       "answer": 0
     },
     {
       "ticker": "MA",
       "label": "마스터카드",
-      "ret": 53.8,
-      "cagr": 9,
+      "ret": 44.6,
+      "cagr": 7.7,
       "choices": [
-        100,
-        50,
-        25
+        80,
+        40,
+        20
       ],
       "answer": 1
     },
     {
       "ticker": "WMT",
       "label": "월마트",
-      "ret": 107.3,
-      "cagr": 15.7,
+      "ret": 99.8,
+      "cagr": 14.9,
       "choices": [
-        200,
-        50,
+        175,
+        40,
         100
       ],
       "answer": 2
@@ -161,23 +161,23 @@
     {
       "ticker": "SPY",
       "label": "S&P500 ETF",
-      "ret": 45.8,
-      "cagr": 7.8,
+      "ret": 38.3,
+      "cagr": 6.7,
       "choices": [
-        20,
-        80,
-        50
+        15,
+        70,
+        40
       ],
       "answer": 2
     },
     {
       "ticker": "AAPL",
       "label": "애플",
-      "ret": 82.3,
-      "cagr": 12.8,
+      "ret": 74.6,
+      "cagr": 11.8,
       "choices": [
-        40,
-        80,
+        30,
+        70,
         150
       ],
       "answer": 1
@@ -185,11 +185,11 @@
     {
       "ticker": "DIA",
       "label": "다우존스 ETF",
-      "ret": 34.6,
-      "cagr": 6.1,
+      "ret": 27.7,
+      "cagr": 5,
       "choices": [
-        60,
-        15,
+        50,
+        10,
         30
       ],
       "answer": 2
@@ -197,43 +197,43 @@
     {
       "ticker": "SMH",
       "label": "반도체 ETF",
-      "ret": 135.6,
-      "cagr": 18.7,
+      "ret": 114.7,
+      "cagr": 16.6,
       "choices": [
-        250,
+        200,
         125,
-        60
+        50
       ],
       "answer": 1
     },
     {
       "ticker": "JPM",
       "label": "JP모건",
-      "ret": 83.7,
-      "cagr": 13,
+      "ret": 77,
+      "cagr": 12.1,
       "choices": [
         150,
         80,
-        40
+        30
       ],
       "answer": 1
     },
     {
       "ticker": "DIS",
       "label": "디즈니",
-      "ret": 25.1,
-      "cagr": 4.6,
+      "ret": 15.9,
+      "cagr": 3,
       "choices": [
-        25,
-        50,
-        10
+        15,
+        30,
+        5
       ],
       "answer": 0
     },
     {
       "ticker": "AMD",
       "label": "AMD",
-      "ret": 226.5,
+      "ret": 226.9,
       "cagr": 26.8,
       "choices": [
         400,
@@ -245,58 +245,58 @@
     {
       "ticker": "INTC",
       "label": "인텔",
-      "ret": 72.3,
-      "cagr": 11.5,
+      "ret": 54,
+      "cagr": 9,
       "choices": [
-        70,
-        30,
-        125
+        50,
+        25,
+        100
       ],
       "answer": 0
     },
     {
       "ticker": "TQQQ",
       "label": "나스닥100 3배 ETF",
-      "ret": 103.2,
-      "cagr": 15.3,
+      "ret": 71.4,
+      "cagr": 11.4,
       "choices": [
-        100,
-        200,
-        50
+        70,
+        125,
+        30
       ],
       "answer": 0
     },
     {
       "ticker": "NVDA",
       "label": "엔비디아",
-      "ret": 237.4,
-      "cagr": 27.6,
+      "ret": 182.4,
+      "cagr": 23.1,
       "choices": [
-        100,
-        450,
-        225
+        80,
+        350,
+        175
       ],
       "answer": 2
     },
     {
       "ticker": "NKE",
       "label": "나이키",
-      "ret": -49.8,
-      "cagr": -12.9,
+      "ret": -55.9,
+      "cagr": -15.2,
       "choices": [
-        -90,
-        -20,
-        -50
+        -100,
+        -25,
+        -60
       ],
       "answer": 2
     },
     {
       "ticker": "AVGO",
       "label": "브로드컴",
-      "ret": 203,
-      "cagr": 24.9,
+      "ret": 196.9,
+      "cagr": 24.4,
       "choices": [
-        400,
+        350,
         90,
         200
       ],
@@ -305,23 +305,23 @@
     {
       "ticker": "NFLX",
       "label": "넷플릭스",
-      "ret": 24.3,
-      "cagr": 4.5,
+      "ret": 15.7,
+      "cagr": 3,
       "choices": [
-        10,
-        25,
-        40
+        5,
+        15,
+        30
       ],
       "answer": 1
     },
     {
       "ticker": "SBUX",
       "label": "스타벅스",
-      "ret": 23.1,
-      "cagr": 4.3,
+      "ret": 16.7,
+      "cagr": 3.1,
       "choices": [
-        40,
-        25,
+        30,
+        15,
         10
       ],
       "answer": 1
@@ -329,23 +329,23 @@
     {
       "ticker": "IWM",
       "label": "러셀2000 소형주 ETF",
-      "ret": 33.7,
-      "cagr": 6,
+      "ret": 25.4,
+      "cagr": 4.6,
       "choices": [
-        15,
-        30,
-        60
+        10,
+        25,
+        50
       ],
       "answer": 1
     },
     {
       "ticker": "MSFT",
       "label": "마이크로소프트",
-      "ret": 39.3,
-      "cagr": 6.9,
+      "ret": 37.1,
+      "cagr": 6.5,
       "choices": [
         40,
-        20,
+        15,
         70
       ],
       "answer": 0
@@ -353,32 +353,32 @@
     {
       "ticker": "V",
       "label": "비자",
-      "ret": 62.9,
-      "cagr": 10.3,
+      "ret": 52.7,
+      "cagr": 8.9,
       "choices": [
-        125,
-        60,
-        30
+        100,
+        50,
+        25
       ],
       "answer": 1
     },
     {
       "ticker": "VOO",
       "label": "S&P500 ETF",
-      "ret": 46.1,
-      "cagr": 7.9,
+      "ret": 38.8,
+      "cagr": 6.8,
       "choices": [
-        50,
-        20,
-        90
+        40,
+        15,
+        70
       ],
       "answer": 0
     },
     {
       "ticker": "000660",
       "label": "SK하이닉스",
-      "ret": 592.4,
-      "cagr": 47.4,
+      "ret": 598,
+      "cagr": 47.6,
       "choices": [
         275,
         1100,
@@ -389,36 +389,36 @@
     {
       "ticker": "005930",
       "label": "삼성전자",
-      "ret": 143.9,
-      "cagr": 19.6,
+      "ret": 150,
+      "cagr": 20.2,
       "choices": [
         150,
         275,
-        60
+        70
       ],
       "answer": 0
     },
     {
       "ticker": "SOXX",
       "label": "반도체 ETF",
-      "ret": -29.8,
-      "cagr": -6.9,
+      "ret": -35.5,
+      "cagr": -8.4,
       "choices": [
         -15,
-        -30,
-        -50
+        -40,
+        -60
       ],
       "answer": 1
     },
     {
       "ticker": "JEPI",
       "label": "JP모건 인컴 ETF",
-      "ret": 19.3,
-      "cagr": 3.6,
+      "ret": 14.2,
+      "cagr": 2.7,
       "choices": [
-        40,
-        10,
-        20
+        25,
+        5,
+        15
       ],
       "answer": 2
     }

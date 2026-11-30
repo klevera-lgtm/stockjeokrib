@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-11-23",
   "events": {
     "dotcom": {
       "topGainers": [
         {
           "ticker": "TECL",
-          "returnPct": 46396.1
+          "returnPct": 38729.6
         },
         {
           "ticker": "NVDA",
-          "returnPct": 45550.3
+          "returnPct": 37978.8
         },
         {
           "ticker": "000660",
-          "returnPct": 32259.7
+          "returnPct": 32347.1
         },
         {
           "ticker": "AVGO",
-          "returnPct": 27404.6
+          "returnPct": 26706.3
         },
         {
           "ticker": "TSLA",
-          "returnPct": 25015.1
-        },
-        {
-          "ticker": "TQQQ",
-          "returnPct": 23607.2
+          "returnPct": 21613.3
         },
         {
           "ticker": "STRL",
-          "returnPct": 22238.5
+          "returnPct": 20242.2
         },
         {
-          "ticker": "ISRG",
-          "returnPct": 21114.4
+          "ticker": "TQQQ",
+          "returnPct": 19894.6
         },
         {
           "ticker": "AAPL",
-          "returnPct": 20568
+          "returnPct": 19646.8
+        },
+        {
+          "ticker": "ISRG",
+          "returnPct": 19579.2
         },
         {
           "ticker": "MA",
-          "returnPct": 15933.7
+          "returnPct": 14939.1
         }
       ]
     },
@@ -49,43 +49,43 @@
       "topGainers": [
         {
           "ticker": "NVDA",
-          "returnPct": 53257.5
+          "returnPct": 44407.7
         },
         {
           "ticker": "TECL",
-          "returnPct": 46396.1
+          "returnPct": 38729.6
         },
         {
           "ticker": "AVGO",
-          "returnPct": 27404.6
+          "returnPct": 26706.3
         },
         {
           "ticker": "TSLA",
-          "returnPct": 25015.1
+          "returnPct": 21613.3
         },
         {
           "ticker": "TQQQ",
-          "returnPct": 23607.2
+          "returnPct": 19894.6
         },
         {
           "ticker": "MU",
-          "returnPct": 15621.5
-        },
-        {
-          "ticker": "NFLX",
-          "returnPct": 13729.8
+          "returnPct": 14347.1
         },
         {
           "ticker": "BTC",
-          "returnPct": 12996.3
+          "returnPct": 13019.4
+        },
+        {
+          "ticker": "NFLX",
+          "returnPct": 12776.5
         },
         {
           "ticker": "UPRO",
-          "returnPct": 10748.4
+          "returnPct": 9228.7
         },
         {
-          "ticker": "USD",
-          "returnPct": 9783.1
+          "ticker": "LNG",
+          "returnPct": 8760.5
         }
       ]
     },
@@ -93,43 +93,43 @@
       "topGainers": [
         {
           "ticker": "NVDA",
-          "returnPct": 30587.9
+          "returnPct": 25498
         },
         {
           "ticker": "BTC",
-          "returnPct": 21169.1
+          "returnPct": 21206.5
         },
         {
           "ticker": "AMD",
-          "returnPct": 19197.3
+          "returnPct": 19190.5
         },
         {
           "ticker": "SOL",
-          "returnPct": 7435.8
-        },
-        {
-          "ticker": "USD",
-          "returnPct": 5577.3
+          "returnPct": 7278.1
         },
         {
           "ticker": "STRL",
-          "returnPct": 5411.1
+          "returnPct": 4918.6
+        },
+        {
+          "ticker": "USD",
+          "returnPct": 4646
         },
         {
           "ticker": "000660",
-          "returnPct": 3460.2
-        },
-        {
-          "ticker": "SHOP",
-          "returnPct": 3412.9
+          "returnPct": 3469.8
         },
         {
           "ticker": "MU",
-          "returnPct": 3391.8
+          "returnPct": 3108.8
         },
         {
-          "ticker": "TECL",
-          "returnPct": 3251.3
+          "ticker": "AVGO",
+          "returnPct": 3096.8
+        },
+        {
+          "ticker": "ANET",
+          "returnPct": 3069
         }
       ]
     },
@@ -137,43 +137,43 @@
       "topGainers": [
         {
           "ticker": "SOL",
-          "returnPct": 7435.8
+          "returnPct": 7278.1
         },
         {
           "ticker": "AMD",
-          "returnPct": 3467.6
+          "returnPct": 3466.3
         },
         {
           "ticker": "NTRA",
-          "returnPct": 3270.6
+          "returnPct": 2931
         },
         {
           "ticker": "SITM",
-          "returnPct": 3079.3
+          "returnPct": 2678.8
         },
         {
           "ticker": "INOD",
-          "returnPct": 2814.3
+          "returnPct": 2410.7
         },
         {
           "ticker": "NVDA",
-          "returnPct": 2522.9
+          "returnPct": 2087.9
         },
         {
           "ticker": "LEU",
-          "returnPct": 2190.3
+          "returnPct": 2083.1
         },
         {
           "ticker": "STRL",
-          "returnPct": 2161.2
+          "returnPct": 1959.1
         },
         {
           "ticker": "LLY",
-          "returnPct": 1942.6
+          "returnPct": 1876.2
         },
         {
           "ticker": "AEHR",
-          "returnPct": 1829.2
+          "returnPct": 1662.8
         }
       ]
     },
@@ -181,43 +181,43 @@
       "topGainers": [
         {
           "ticker": "SOL",
-          "returnPct": 7435.8
-        },
-        {
-          "ticker": "NVDA",
-          "returnPct": 3474.2
+          "returnPct": 7278.1
         },
         {
           "ticker": "LEU",
-          "returnPct": 3237.1
+          "returnPct": 3080.9
+        },
+        {
+          "ticker": "NVDA",
+          "returnPct": 2881.4
         },
         {
           "ticker": "SITM",
-          "returnPct": 3079.3
+          "returnPct": 2678.8
         },
         {
           "ticker": "AEHR",
-          "returnPct": 2194.7
+          "returnPct": 1996.8
         },
         {
           "ticker": "STRL",
-          "returnPct": 2064.1
-        },
-        {
-          "ticker": "USD",
-          "returnPct": 1796.1
-        },
-        {
-          "ticker": "VRT",
-          "returnPct": 1729.5
-        },
-        {
-          "ticker": "PLTR",
-          "returnPct": 1712.3
+          "returnPct": 1870.7
         },
         {
           "ticker": "AMD",
-          "returnPct": 1690.6
+          "returnPct": 1689.9
+        },
+        {
+          "ticker": "000660",
+          "returnPct": 1643.5
+        },
+        {
+          "ticker": "VRT",
+          "returnPct": 1601.9
+        },
+        {
+          "ticker": "FTAI",
+          "returnPct": 1487.5
         }
       ]
     },
@@ -225,43 +225,43 @@
       "topGainers": [
         {
           "ticker": "SOL",
-          "returnPct": 7435.8
+          "returnPct": 7278.1
         },
         {
           "ticker": "INOD",
-          "returnPct": 2738.3
-        },
-        {
-          "ticker": "NVDA",
-          "returnPct": 2088.7
+          "returnPct": 2345.2
         },
         {
           "ticker": "AEHR",
-          "returnPct": 1927.9
+          "returnPct": 1753
+        },
+        {
+          "ticker": "NVDA",
+          "returnPct": 1725.7
         },
         {
           "ticker": "STRL",
-          "returnPct": 1903.3
+          "returnPct": 1724.3
         },
         {
           "ticker": "BE",
-          "returnPct": 1737.9
+          "returnPct": 1505.3
+        },
+        {
+          "ticker": "CRWD",
+          "returnPct": 1452.1
         },
         {
           "ticker": "PLTR",
-          "returnPct": 1712.3
+          "returnPct": 1410.4
         },
         {
           "ticker": "SITM",
-          "returnPct": 1575.4
+          "returnPct": 1364.3
         },
         {
           "ticker": "DELL",
-          "returnPct": 1524
-        },
-        {
-          "ticker": "VRT",
-          "returnPct": 1427.7
+          "returnPct": 1324.5
         }
       ]
     },
@@ -269,43 +269,43 @@
       "topGainers": [
         {
           "ticker": "SOL",
-          "returnPct": 7435.8
+          "returnPct": 7278.1
         },
         {
           "ticker": "INOD",
-          "returnPct": 4084.6
+          "returnPct": 3505.1
         },
         {
           "ticker": "FTAI",
-          "returnPct": 3794.5
+          "returnPct": 3428.3
         },
         {
           "ticker": "BE",
-          "returnPct": 3555.2
+          "returnPct": 3092.6
         },
         {
           "ticker": "STRL",
-          "returnPct": 2868.9
+          "returnPct": 2603.6
         },
         {
           "ticker": "AEHR",
-          "returnPct": 2642.1
-        },
-        {
-          "ticker": "NVDA",
-          "returnPct": 2389.1
+          "returnPct": 2405.7
         },
         {
           "ticker": "HUT",
-          "returnPct": 2340
+          "returnPct": 2037.2
         },
         {
           "ticker": "ATI",
-          "returnPct": 2225.6
+          "returnPct": 2023.1
         },
         {
           "ticker": "RIOT",
-          "returnPct": 2183.3
+          "returnPct": 1999.6
+        },
+        {
+          "ticker": "NVDA",
+          "returnPct": 1976.3
         }
       ]
     },
@@ -313,43 +313,43 @@
       "topGainers": [
         {
           "ticker": "SOL",
-          "returnPct": 3790.7
+          "returnPct": 3709.3
         },
         {
           "ticker": "LQDA",
-          "returnPct": 1820.3
+          "returnPct": 1714.3
         },
         {
           "ticker": "AEHR",
-          "returnPct": 1701.7
+          "returnPct": 1546.3
         },
         {
           "ticker": "STRL",
-          "returnPct": 1422.7
-        },
-        {
-          "ticker": "NVDA",
-          "returnPct": 1052.2
+          "returnPct": 1286.6
         },
         {
           "ticker": "ATI",
-          "returnPct": 1035.2
+          "returnPct": 936.3
         },
         {
-          "ticker": "NVDL",
-          "returnPct": 957.5
+          "ticker": "NVDA",
+          "returnPct": 861.1
+        },
+        {
+          "ticker": "ANET",
+          "returnPct": 847.1
+        },
+        {
+          "ticker": "000660",
+          "returnPct": 831.6
         },
         {
           "ticker": "FTAI",
-          "returnPct": 920.8
+          "returnPct": 824.8
         },
         {
-          "ticker": "STX",
-          "returnPct": 900.9
-        },
-        {
-          "ticker": "CRDO",
-          "returnPct": 892
+          "ticker": "VRT",
+          "returnPct": 801.9
         }
       ]
     },
@@ -357,43 +357,43 @@
       "topGainers": [
         {
           "ticker": "LQDA",
-          "returnPct": 1020.8
+          "returnPct": 958.9
         },
         {
           "ticker": "ATI",
-          "returnPct": 1014.3
-        },
-        {
-          "ticker": "NVDL",
-          "returnPct": 957.5
+          "returnPct": 917.2
         },
         {
           "ticker": "STRL",
-          "returnPct": 912.5
-        },
-        {
-          "ticker": "CRDO",
-          "returnPct": 892
-        },
-        {
-          "ticker": "PLTR",
-          "returnPct": 829.1
+          "returnPct": 822
         },
         {
           "ticker": "000660",
-          "returnPct": 800
+          "returnPct": 802.4
+        },
+        {
+          "ticker": "CRDO",
+          "returnPct": 757.2
+        },
+        {
+          "ticker": "NVDL",
+          "returnPct": 691.6
+        },
+        {
+          "ticker": "PLTR",
+          "returnPct": 674.4
         },
         {
           "ticker": "FTAI",
-          "returnPct": 700.1
+          "returnPct": 624.8
         },
         {
-          "ticker": "AAOI",
-          "returnPct": 676.1
+          "ticker": "VRT",
+          "returnPct": 584.9
         },
         {
           "ticker": "BE",
-          "returnPct": 636.3
+          "returnPct": 543.1
         }
       ]
     },
@@ -401,43 +401,43 @@
       "topGainers": [
         {
           "ticker": "PLTR",
-          "returnPct": 1112.5
+          "returnPct": 910.5
         },
         {
           "ticker": "BE",
-          "returnPct": 971.1
-        },
-        {
-          "ticker": "NVDL",
-          "returnPct": 957.5
-        },
-        {
-          "ticker": "STRL",
-          "returnPct": 926.6
-        },
-        {
-          "ticker": "AAOI",
-          "returnPct": 892.7
-        },
-        {
-          "ticker": "ATI",
-          "returnPct": 864.4
-        },
-        {
-          "ticker": "LQDA",
-          "returnPct": 860.2
+          "returnPct": 835.5
         },
         {
           "ticker": "000660",
-          "returnPct": 832.7
+          "returnPct": 835.2
         },
         {
-          "ticker": "CRDO",
-          "returnPct": 802.9
+          "ticker": "STRL",
+          "returnPct": 834.8
+        },
+        {
+          "ticker": "LQDA",
+          "returnPct": 807.2
+        },
+        {
+          "ticker": "ATI",
+          "returnPct": 780.4
+        },
+        {
+          "ticker": "AAOI",
+          "returnPct": 699.3
+        },
+        {
+          "ticker": "NVDL",
+          "returnPct": 691.6
         },
         {
           "ticker": "VRT",
-          "returnPct": 750.3
+          "returnPct": 691
+        },
+        {
+          "ticker": "CRDO",
+          "returnPct": 680.2
         }
       ]
     },
@@ -445,43 +445,43 @@
       "topGainers": [
         {
           "ticker": "APP",
-          "returnPct": 2231.8
+          "returnPct": 1934.4
         },
         {
           "ticker": "PLTR",
-          "returnPct": 1890.4
-        },
-        {
-          "ticker": "AAOI",
-          "returnPct": 1398.2
+          "returnPct": 1558.8
         },
         {
           "ticker": "000660",
-          "returnPct": 1265.6
+          "returnPct": 1269.3
+        },
+        {
+          "ticker": "AAOI",
+          "returnPct": 1106.2
         },
         {
           "ticker": "VRT",
-          "returnPct": 1109.5
+          "returnPct": 1025.1
         },
         {
           "ticker": "MU",
-          "returnPct": 1099.8
-        },
-        {
-          "ticker": "NVDA",
-          "returnPct": 1014
+          "returnPct": 1002.6
         },
         {
           "ticker": "LQDA",
-          "returnPct": 1012.2
+          "returnPct": 950.8
         },
         {
           "ticker": "STX",
-          "returnPct": 1010.1
+          "returnPct": 895.4
         },
         {
           "ticker": "WDC",
-          "returnPct": 987.2
+          "returnPct": 871.8
+        },
+        {
+          "ticker": "NVDA",
+          "returnPct": 829.2
         }
       ]
     },
@@ -489,43 +489,43 @@
       "topGainers": [
         {
           "ticker": "APP",
-          "returnPct": 2883.6
+          "returnPct": 2503.1
         },
         {
           "ticker": "PLTR",
-          "returnPct": 2138.9
-        },
-        {
-          "ticker": "AAOI",
-          "returnPct": 1398.2
+          "returnPct": 1765.9
         },
         {
           "ticker": "000660",
-          "returnPct": 1195.4
+          "returnPct": 1198.9
         },
         {
-          "ticker": "RKLB",
-          "returnPct": 1056.4
+          "ticker": "AAOI",
+          "returnPct": 1106.2
         },
         {
           "ticker": "MU",
-          "returnPct": 1045.3
-        },
-        {
-          "ticker": "RGTI",
-          "returnPct": 1022.4
+          "returnPct": 952.5
         },
         {
           "ticker": "VRT",
-          "returnPct": 1012
+          "returnPct": 934.4
         },
         {
-          "ticker": "CRDO",
-          "returnPct": 992.3
+          "ticker": "RKLB",
+          "returnPct": 932.3
         },
         {
           "ticker": "SYRE",
-          "returnPct": 959.4
+          "returnPct": 846.5
+        },
+        {
+          "ticker": "CRDO",
+          "returnPct": 843.9
+        },
+        {
+          "ticker": "RGTI",
+          "returnPct": 840.1
         }
       ]
     },
@@ -533,43 +533,43 @@
       "topGainers": [
         {
           "ticker": "APP",
-          "returnPct": 3620.5
+          "returnPct": 3145.9
         },
         {
           "ticker": "PLTR",
-          "returnPct": 2594.4
+          "returnPct": 2145.5
         },
         {
           "ticker": "AAOI",
-          "returnPct": 2075.5
+          "returnPct": 1651.6
         },
         {
           "ticker": "000660",
-          "returnPct": 1407.6
-        },
-        {
-          "ticker": "NVDL",
-          "returnPct": 1334.8
+          "returnPct": 1411.7
         },
         {
           "ticker": "VRT",
-          "returnPct": 1248.6
-        },
-        {
-          "ticker": "RKLB",
-          "returnPct": 1214.7
+          "returnPct": 1154.5
         },
         {
           "ticker": "MU",
-          "returnPct": 1203.8
+          "returnPct": 1098.1
+        },
+        {
+          "ticker": "RKLB",
+          "returnPct": 1073.6
         },
         {
           "ticker": "HUT",
-          "returnPct": 1182.6
+          "returnPct": 1023.5
         },
         {
           "ticker": "WDC",
-          "returnPct": 1135.7
+          "returnPct": 1004.6
+        },
+        {
+          "ticker": "NVDL",
+          "returnPct": 974
         }
       ]
     },
@@ -577,43 +577,43 @@
       "topGainers": [
         {
           "ticker": "AXTI",
-          "returnPct": 1623.7
+          "returnPct": 1348.8
         },
         {
           "ticker": "BE",
-          "returnPct": 1540
+          "returnPct": 1332.5
         },
         {
           "ticker": "LITE",
-          "returnPct": 687.5
-        },
-        {
-          "ticker": "RGTI",
-          "returnPct": 593.5
+          "returnPct": 604.7
         },
         {
           "ticker": "GH",
-          "returnPct": 578.4
-        },
-        {
-          "ticker": "MU",
-          "returnPct": 552
+          "returnPct": 534
         },
         {
           "ticker": "000660",
-          "returnPct": 516.8
+          "returnPct": 518.5
+        },
+        {
+          "ticker": "MU",
+          "returnPct": 499.2
+        },
+        {
+          "ticker": "RGTI",
+          "returnPct": 480.9
         },
         {
           "ticker": "WDC",
-          "returnPct": 489.1
-        },
-        {
-          "ticker": "STX",
-          "returnPct": 429.4
+          "returnPct": 426.6
         },
         {
           "ticker": "LQDA",
-          "returnPct": 424.7
+          "returnPct": 395.7
+        },
+        {
+          "ticker": "STX",
+          "returnPct": 374.7
         }
       ]
     },
@@ -621,43 +621,43 @@
       "topGainers": [
         {
           "ticker": "AXTI",
-          "returnPct": 2261.7
-        },
-        {
-          "ticker": "MRNA",
-          "returnPct": 741.8
+          "returnPct": 1885.1
         },
         {
           "ticker": "LITE",
-          "returnPct": 709.3
+          "returnPct": 624.2
         },
         {
-          "ticker": "BE",
-          "returnPct": 667.5
+          "ticker": "MRNA",
+          "returnPct": 618
         },
         {
           "ticker": "MU",
-          "returnPct": 631.1
+          "returnPct": 571.9
+        },
+        {
+          "ticker": "BE",
+          "returnPct": 570.4
         },
         {
           "ticker": "WDC",
-          "returnPct": 617.5
+          "returnPct": 541.3
         },
         {
           "ticker": "SYRE",
-          "returnPct": 584
-        },
-        {
-          "ticker": "STX",
           "returnPct": 511.1
         },
         {
           "ticker": "000660",
-          "returnPct": 466.8
+          "returnPct": 468.4
+        },
+        {
+          "ticker": "STX",
+          "returnPct": 447.9
         },
         {
           "ticker": "AEHR",
-          "returnPct": 455.4
+          "returnPct": 407.5
         }
       ]
     }
