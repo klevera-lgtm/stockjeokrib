@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-03",
-  "updated_at": "2026-12-03T21:17:03.223206",
+  "last_updated": "2026-12-04",
+  "updated_at": "2026-12-04T10:56:07.572695",
   "total_tickers": 147,
-  "updated": 1,
-  "skipped": 452,
+  "updated": 449,
+  "skipped": 5,
   "failed": [],
   "categories": {
     "미국 대형주 ETF": [
