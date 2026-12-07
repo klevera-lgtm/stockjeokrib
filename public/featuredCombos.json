@@ -1,524 +1,524 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-07",
   "combos": {
     "1mo": {
       "all_with": {
         "tickers": [
-          "AKAN",
           "UBT",
-          "ETHD",
-          "VIVS",
-          "VIX"
+          "IONX",
+          "FTNT",
+          "PANW",
+          "NET"
         ],
         "strategies": [
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
           "daily",
+          "weekly-fri",
+          "daily",
+          "daily",
+          "daily"
+        ],
+        "cagrs": [
+          99.99,
+          99.99,
+          59.685,
+          50.2598,
+          23.7263
+        ],
+        "simpleReturns": [
+          0.4253,
+          0.3776,
+          0.3245,
+          0.3093,
+          0.2455
+        ],
+        "combinedCagr": 83.3654,
+        "combinedSimpleReturn": 0.3365
+      },
+      "all_without": {
+        "tickers": [
+          "FTNT",
+          "PANW",
+          "NET",
+          "ETHD",
+          "BE"
+        ],
+        "strategies": [
+          "daily",
+          "daily",
+          "daily",
+          "daily",
+          "weekly-fri"
+        ],
+        "cagrs": [
+          59.685,
+          50.2598,
+          23.7263,
+          21.1148,
+          20.8818
+        ],
+        "simpleReturns": [
+          0.3245,
+          0.3093,
+          0.2455,
+          0.2361,
+          0.2352
+        ],
+        "combinedCagr": 35.1335,
+        "combinedSimpleReturn": 0.2701
+      },
+      "etf_with": {
+        "tickers": [
+          "UBT",
+          "IONX",
+          "HACK",
+          "TSLL",
+          "AGQ"
+        ],
+        "strategies": [
+          "daily",
+          "weekly-fri",
+          "daily",
+          "weekly-fri",
           "monthly-first"
         ],
         "cagrs": [
           99.99,
           99.99,
-          99.99,
-          99.99,
-          99.99
+          10.2176,
+          4.8688,
+          3.672
         ],
         "simpleReturns": [
-          3.0609,
-          0.9889,
-          0.8306,
-          0.7755,
-          0.7394
+          0.4253,
+          0.3776,
+          0.1799,
+          0.1288,
+          0.1113
         ],
-        "combinedCagr": 99.99,
-        "combinedSimpleReturn": 1.2791
-      },
-      "all_without": {
-        "tickers": [
-          "AKAN",
-          "ETHD",
-          "VIVS",
-          "VIX",
-          "BITO"
-        ],
-        "strategies": [
-          "monthly-first",
-          "monthly-first",
-          "daily",
-          "monthly-first",
-          "daily"
-        ],
-        "cagrs": [
-          99.99,
-          99.99,
-          99.99,
-          99.99,
-          99.99
-        ],
-        "simpleReturns": [
-          3.0609,
-          0.8306,
-          0.7755,
-          0.7394,
-          0.5133
-        ],
-        "combinedCagr": 99.99,
-        "combinedSimpleReturn": 1.1839
-      },
-      "etf_with": {
-        "tickers": [
-          "UBT",
-          "BITO",
-          "INDA",
-          "KSA",
-          "TMF"
-        ],
-        "strategies": [
-          "monthly-first",
-          "daily",
-          "monthly-first",
-          "monthly-first",
-          "daily"
-        ],
-        "cagrs": [
-          99.99,
-          99.99,
-          2.9776,
-          0.3545,
-          0.2236
-        ],
-        "simpleReturns": [
-          0.9889,
-          0.5133,
-          0.0991,
-          0.021,
-          0.0139
-        ],
-        "combinedCagr": 99.99,
-        "combinedSimpleReturn": 0.3272
+        "combinedCagr": 60.3828,
+        "combinedSimpleReturn": 0.2446
       },
       "etf_without": {
         "tickers": [
+          "HACK",
+          "ARKG",
+          "EWY",
           "BITO",
-          "INDA",
-          "KSA",
-          "IEF",
-          "TLT"
+          "XBI"
         ],
         "strategies": [
           "daily",
-          "monthly-first",
-          "monthly-first",
+          "weekly-fri",
+          "weekly-fri",
           "daily",
-          "daily"
+          "weekly-fri"
         ],
         "cagrs": [
-          99.99,
-          2.9776,
-          0.3545,
-          0.0924,
-          0.0873
+          10.2176,
+          2.1675,
+          2.1497,
+          2.0493,
+          1.9945
         ],
         "simpleReturns": [
-          0.5133,
-          0.0991,
-          0.021,
-          0.0061,
-          0.0057
+          0.1799,
+          0.0821,
+          0.0817,
+          0.0793,
+          0.078
         ],
-        "combinedCagr": 85.5426,
-        "combinedSimpleReturn": 0.129
+        "combinedCagr": 3.7157,
+        "combinedSimpleReturn": 0.1002
       }
     },
     "3mo": {
       "all_with": {
         "tickers": [
-          "AKAN",
-          "ETHD",
-          "VIX",
           "UBT",
-          "LQDA"
+          "ETHD",
+          "LQDA",
+          "GKOS",
+          "APP"
         ],
         "strategies": [
-          "monthly-first",
-          "monthly-first",
+          "daily",
           "daily",
           "monthly-first",
+          "daily",
           "monthly-first"
         ],
         "cagrs": [
-          67.7027,
-          20.9897,
-          20.222,
-          19.5657,
-          4.4745
+          12.2086,
+          11.8343,
+          4.8812,
+          2.9031,
+          2.3424
         ],
         "simpleReturns": [
-          1.7707,
-          1.1056,
-          1.0877,
-          1.0719,
-          0.5062
+          0.8492,
+          0.8366,
+          0.525,
+          0.3831,
+          0.333
         ],
-        "combinedCagr": 26.5909,
-        "combinedSimpleReturn": 1.1084
+        "combinedCagr": 6.8339,
+        "combinedSimpleReturn": 0.5854
       },
       "all_without": {
         "tickers": [
-          "AKAN",
           "ETHD",
-          "VIX",
           "LQDA",
-          "SQQQ"
+          "GKOS",
+          "APP",
+          "AKAN"
         ],
         "strategies": [
-          "monthly-first",
+          "daily",
           "monthly-first",
           "daily",
           "monthly-first",
           "daily"
         ],
         "cagrs": [
-          67.7027,
-          20.9897,
-          20.222,
-          4.4745,
-          4.3692
+          11.8343,
+          4.8812,
+          2.9031,
+          2.3424,
+          2.2542
         ],
         "simpleReturns": [
-          1.7707,
-          1.1056,
-          1.0877,
-          0.5062,
-          0.4992
+          0.8366,
+          0.525,
+          0.3831,
+          0.333,
+          0.3245
         ],
-        "combinedCagr": 23.5516,
-        "combinedSimpleReturn": 0.9939
+        "combinedCagr": 4.843,
+        "combinedSimpleReturn": 0.4805
       },
       "etf_with": {
         "tickers": [
           "UBT",
+          "HACK",
           "BITO",
-          "ETHA",
+          "TSLL",
+          "XBI"
+        ],
+        "strategies": [
+          "daily",
+          "weekly-fri",
+          "daily",
+          "weekly-fri",
+          "weekly-fri"
+        ],
+        "cagrs": [
+          12.2086,
+          1.025,
+          0.8493,
+          0.7224,
+          0.3643
+        ],
+        "simpleReturns": [
+          0.8492,
+          0.183,
+          0.1577,
+          0.1383,
+          0.0768
+        ],
+        "combinedCagr": 3.0339,
+        "combinedSimpleReturn": 0.281
+      },
+      "etf_without": {
+        "tickers": [
+          "HACK",
+          "BITO",
+          "XBI",
           "INDA",
           "XLP"
         ],
         "strategies": [
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "monthly-first"
+          "weekly-fri",
+          "daily",
+          "weekly-fri",
+          "daily",
+          "daily"
         ],
         "cagrs": [
-          19.5657,
-          3.7278,
-          2.2131,
-          0.5334,
-          0.2628
+          1.025,
+          0.8493,
+          0.3643,
+          0.3567,
+          0.3107
         ],
         "simpleReturns": [
-          1.0719,
-          0.4539,
-          0.3248,
-          0.1085,
-          0.0578
+          0.183,
+          0.1577,
+          0.0768,
+          0.0754,
+          0.0666
         ],
-        "combinedCagr": 5.2605,
-        "combinedSimpleReturn": 0.4034
-      },
-      "etf_without": {
-        "tickers": [
-          "BITO",
-          "ETHA",
-          "INDA",
-          "XLP",
-          "XLU"
-        ],
-        "strategies": [
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "monthly-first"
-        ],
-        "cagrs": [
-          3.7278,
-          2.2131,
-          0.5334,
-          0.2628,
-          0.0901
-        ],
-        "simpleReturns": [
-          0.4539,
-          0.3248,
-          0.1085,
-          0.0578,
-          0.021
-        ],
-        "combinedCagr": 1.3654,
-        "combinedSimpleReturn": 0.1932
+        "combinedCagr": 0.5812,
+        "combinedSimpleReturn": 0.1119
       }
     },
     "6mo": {
       "all_with": {
         "tickers": [
           "MRNA",
-          "VIX",
-          "ETHA",
+          "MRNY",
           "UBT",
-          "MRNY"
+          "ETHA",
+          "FIGS"
         ],
         "strategies": [
           "daily",
           "daily",
-          "monthly-first",
-          "monthly-first",
+          "daily",
+          "daily",
           "daily"
         ],
         "cagrs": [
-          3.7893,
-          3.6079,
-          3.1861,
-          3.08,
-          2.2501
+          5.3914,
+          2.8149,
+          2.5226,
+          2.1363,
+          1.5787
         ],
         "simpleReturns": [
-          1.1455,
-          1.1143,
-          1.0092,
-          0.9842,
-          0.7761
+          1.482,
+          0.9274,
+          0.8536,
+          0.751,
+          0.5908
         ],
-        "combinedCagr": 3.1827,
-        "combinedSimpleReturn": 1.0059
-      },
-      "all_without": {
-        "tickers": [
-          "MRNA",
-          "VIX",
-          "ETHA",
-          "MRNY",
-          "BITO"
-        ],
-        "strategies": [
-          "daily",
-          "daily",
-          "monthly-first",
-          "daily",
-          "monthly-first"
-        ],
-        "cagrs": [
-          3.7893,
-          3.6079,
-          3.1861,
-          2.2501,
-          1.6845
-        ],
-        "simpleReturns": [
-          1.1455,
-          1.1143,
-          1.0092,
-          0.7761,
-          0.6181
-        ],
-        "combinedCagr": 2.9036,
-        "combinedSimpleReturn": 0.9326
-      },
-      "etf_with": {
-        "tickers": [
-          "ETHA",
-          "UBT",
-          "BITO",
-          "INDA",
-          "XLP"
-        ],
-        "strategies": [
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "monthly-first"
-        ],
-        "cagrs": [
-          3.1861,
-          3.08,
-          1.6845,
-          0.184,
-          0.1437
-        ],
-        "simpleReturns": [
-          1.0092,
-          0.9842,
-          0.6181,
-          0.0858,
-          0.0676
-        ],
-        "combinedCagr": 1.6556,
-        "combinedSimpleReturn": 0.553
-      },
-      "etf_without": {
-        "tickers": [
-          "ETHA",
-          "BITO",
-          "INDA",
-          "XLP",
-          "XLV"
-        ],
-        "strategies": [
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "monthly-first",
-          "daily"
-        ],
-        "cagrs": [
-          3.1861,
-          1.6845,
-          0.184,
-          0.1437,
-          0.1342
-        ],
-        "simpleReturns": [
-          1.0092,
-          0.6181,
-          0.0858,
-          0.0676,
-          0.0633
-        ],
-        "combinedCagr": 1.0665,
-        "combinedSimpleReturn": 0.3688
-      }
-    },
-    "1yr": {
-      "all_with": {
-        "tickers": [
-          "MRNA",
-          "MRNY",
-          "AKAN",
-          "TWST",
-          "ETHA"
-        ],
-        "strategies": [
-          "ma200",
-          "ma200",
-          "rsi20",
-          "ma200",
-          "rsi20"
-        ],
-        "cagrs": [
-          7.0462,
-          3.8041,
-          3.0182,
-          2.3096,
-          1.8989
-        ],
-        "simpleReturns": [
-          6.8533,
-          3.7172,
-          2.9537,
-          2.2639,
-          1.8632
-        ],
-        "combinedCagr": 3.6154,
-        "combinedSimpleReturn": 3.5302
+        "combinedCagr": 2.8888,
+        "combinedSimpleReturn": 0.921
       },
       "all_without": {
         "tickers": [
           "MRNA",
           "MRNY",
-          "AKAN",
-          "TWST",
-          "ETHA"
+          "ETHA",
+          "FIGS",
+          "GKOS"
         ],
         "strategies": [
-          "ma200",
-          "ma200",
-          "rsi20",
-          "ma200",
-          "rsi20"
+          "daily",
+          "daily",
+          "daily",
+          "daily",
+          "daily"
         ],
         "cagrs": [
-          7.0462,
-          3.8041,
-          3.0182,
-          2.3096,
-          1.8989
+          5.3914,
+          2.8149,
+          2.1363,
+          1.5787,
+          1.426
         ],
         "simpleReturns": [
-          6.8533,
-          3.7172,
-          2.9537,
-          2.2639,
-          1.8632
+          1.482,
+          0.9274,
+          0.751,
+          0.5908,
+          0.5439
         ],
-        "combinedCagr": 3.6154,
-        "combinedSimpleReturn": 3.5302
+        "combinedCagr": 2.6695,
+        "combinedSimpleReturn": 0.859
       },
       "etf_with": {
         "tickers": [
-          "ETHA",
           "UBT",
-          "USO",
-          "BITO",
-          "HACK"
-        ],
-        "strategies": [
-          "rsi20",
-          "rsi30",
-          "ma200",
-          "rsi20",
-          "rsi30"
-        ],
-        "cagrs": [
-          1.8989,
-          1.069,
-          1.0173,
-          0.858,
-          0.5111
-        ],
-        "simpleReturns": [
-          1.8632,
-          1.0515,
-          1.0009,
-          0.8446,
-          0.5039
-        ],
-        "combinedCagr": 1.0709,
-        "combinedSimpleReturn": 1.0528
-      },
-      "etf_without": {
-        "tickers": [
           "ETHA",
-          "USO",
           "BITO",
           "HACK",
           "WCLD"
         ],
         "strategies": [
-          "rsi20",
+          "daily",
+          "daily",
+          "daily",
+          "daily",
+          "daily"
+        ],
+        "cagrs": [
+          2.5226,
+          2.1363,
+          0.721,
+          0.6024,
+          0.3122
+        ],
+        "simpleReturns": [
+          0.8536,
+          0.751,
+          0.3048,
+          0.26,
+          0.1424
+        ],
+        "combinedCagr": 1.2589,
+        "combinedSimpleReturn": 0.4623
+      },
+      "etf_without": {
+        "tickers": [
+          "ETHA",
+          "BITO",
+          "HACK",
+          "WCLD",
+          "XLV"
+        ],
+        "strategies": [
+          "daily",
+          "daily",
+          "daily",
+          "daily",
+          "daily"
+        ],
+        "cagrs": [
+          2.1363,
+          0.721,
+          0.6024,
+          0.3122,
+          0.2041
+        ],
+        "simpleReturns": [
+          0.751,
+          0.3048,
+          0.26,
+          0.1424,
+          0.0953
+        ],
+        "combinedCagr": 0.7952,
+        "combinedSimpleReturn": 0.3107
+      }
+    },
+    "1yr": {
+      "all_with": {
+        "tickers": [
+          "MRNY",
+          "MRNA",
+          "TWST",
+          "OKTA",
+          "PANW"
+        ],
+        "strategies": [
           "ma200",
+          "ma100",
+          "ma200",
+          "rsi30",
+          "rsi30"
+        ],
+        "cagrs": [
+          4.6013,
+          4.4317,
+          2.4949,
+          2.4692,
+          1.9182
+        ],
+        "simpleReturns": [
+          4.4902,
+          4.3258,
+          2.4444,
+          2.4194,
+          1.882
+        ],
+        "combinedCagr": 3.1831,
+        "combinedSimpleReturn": 3.1123
+      },
+      "all_without": {
+        "tickers": [
+          "MRNY",
+          "MRNA",
+          "TWST",
+          "OKTA",
+          "PANW"
+        ],
+        "strategies": [
+          "ma200",
+          "ma100",
+          "ma200",
+          "rsi30",
+          "rsi30"
+        ],
+        "cagrs": [
+          4.6013,
+          4.4317,
+          2.4949,
+          2.4692,
+          1.9182
+        ],
+        "simpleReturns": [
+          4.4902,
+          4.3258,
+          2.4444,
+          2.4194,
+          1.882
+        ],
+        "combinedCagr": 3.1831,
+        "combinedSimpleReturn": 3.1123
+      },
+      "etf_with": {
+        "tickers": [
+          "ETHA",
+          "UBT",
+          "USO",
+          "HACK",
+          "WCLD"
+        ],
+        "strategies": [
           "rsi20",
+          "rsi30",
+          "ma200",
           "rsi30",
           "rsi20"
         ],
         "cagrs": [
-          1.8989,
-          1.0173,
-          0.858,
-          0.5111,
-          0.4387
+          1.8071,
+          1.0296,
+          1.0101,
+          0.8865,
+          0.6254
         ],
         "simpleReturns": [
-          1.8632,
-          1.0009,
-          0.8446,
-          0.5039,
-          0.4327
+          1.7736,
+          1.0129,
+          0.9938,
+          0.8726,
+          0.6162
         ],
-        "combinedCagr": 0.9448,
-        "combinedSimpleReturn": 0.9291
+        "combinedCagr": 1.0717,
+        "combinedSimpleReturn": 1.0538
+      },
+      "etf_without": {
+        "tickers": [
+          "ETHA",
+          "USO",
+          "HACK",
+          "WCLD",
+          "BITO"
+        ],
+        "strategies": [
+          "rsi20",
+          "ma200",
+          "rsi30",
+          "rsi20",
+          "rsi20"
+        ],
+        "cagrs": [
+          1.8071,
+          1.0101,
+          0.8865,
+          0.6254,
+          0.5498
+        ],
+        "simpleReturns": [
+          1.7736,
+          0.9938,
+          0.8726,
+          0.6162,
+          0.5419
+        ],
+        "combinedCagr": 0.9758,
+        "combinedSimpleReturn": 0.9596
       }
     },
     "2yr": {
@@ -538,21 +538,21 @@
           "rsi30"
         ],
         "cagrs": [
-          3.8348,
-          1.9527,
-          1.8091,
-          1.566,
-          1.394
+          4.3014,
+          2.6383,
+          2.2051,
+          1.7996,
+          1.5331
         ],
         "simpleReturns": [
-          21.8274,
-          7.5777,
-          6.7691,
-          5.4918,
-          4.6562
+          26.4077,
+          11.9825,
+          9.0939,
+          6.7171,
+          5.3275
         ],
-        "combinedCagr": 2.1113,
-        "combinedSimpleReturn": 9.2645
+        "combinedCagr": 2.4955,
+        "combinedSimpleReturn": 11.9057
       },
       "all_without": {
         "tickers": [
@@ -570,85 +570,85 @@
           "rsi30"
         ],
         "cagrs": [
-          3.8348,
-          1.9527,
-          1.8091,
-          1.566,
-          1.394
+          4.3014,
+          2.6383,
+          2.2051,
+          1.7996,
+          1.5331
         ],
         "simpleReturns": [
-          21.8274,
-          7.5777,
-          6.7691,
-          5.4918,
-          4.6562
+          26.4077,
+          11.9825,
+          9.0939,
+          6.7171,
+          5.3275
         ],
-        "combinedCagr": 2.1113,
-        "combinedSimpleReturn": 9.2645
+        "combinedCagr": 2.4955,
+        "combinedSimpleReturn": 11.9057
       },
       "etf_with": {
         "tickers": [
           "ETHA",
           "381180",
-          "390390",
           "ARKG",
-          "UBT"
+          "390390",
+          "EWT"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
-          "rsi20",
           "rsi30",
-          "rsi30"
+          "rsi20",
+          "rsi20"
         ],
         "cagrs": [
-          0.6403,
-          0.587,
-          0.5483,
-          0.4434,
-          0.4164
+          0.6089,
+          0.6052,
+          0.5781,
+          0.5546,
+          0.5
         ],
         "simpleReturns": [
-          1.6705,
-          1.5012,
-          1.3816,
-          1.072,
-          0.9958
+          1.5701,
+          1.5584,
+          1.4733,
+          1.4008,
+          1.2364
         ],
-        "combinedCagr": 0.5271,
-        "combinedSimpleReturn": 1.3242
+        "combinedCagr": 0.5694,
+        "combinedSimpleReturn": 1.4478
       },
       "etf_without": {
         "tickers": [
           "ETHA",
           "381180",
-          "390390",
           "ARKG",
-          "USO"
+          "390390",
+          "EWT"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
-          "rsi20",
           "rsi30",
-          "ma200"
+          "rsi20",
+          "rsi20"
         ],
         "cagrs": [
-          0.6403,
-          0.587,
-          0.5483,
-          0.4434,
-          0.401
+          0.6089,
+          0.6052,
+          0.5781,
+          0.5546,
+          0.5
         ],
         "simpleReturns": [
-          1.6705,
-          1.5012,
-          1.3816,
-          1.072,
-          0.953
+          1.5701,
+          1.5584,
+          1.4733,
+          1.4008,
+          1.2364
         ],
-        "combinedCagr": 0.524,
-        "combinedSimpleReturn": 1.3157
+        "combinedCagr": 0.5694,
+        "combinedSimpleReturn": 1.4478
       }
     },
     "3yr": {
@@ -658,31 +658,31 @@
           "BE",
           "STX",
           "LITE",
-          "SYRE"
+          "MRNA"
         ],
         "strategies": [
           "rsi30",
           "rsi30",
           "rsi20",
           "ma10",
-          "rsi30"
+          "ma200"
         ],
         "cagrs": [
-          1.6658,
-          1.2664,
-          0.8684,
-          0.7047,
-          0.6809
+          1.8356,
+          1.6009,
+          0.9794,
+          0.8267,
+          0.8203
         ],
         "simpleReturns": [
-          17.7543,
-          10.5449,
-          5.4802,
-          3.9269,
-          3.7244
+          21.5577,
+          16.4231,
+          6.7014,
+          5.0576,
+          4.9948
         ],
-        "combinedCagr": 1.0372,
-        "combinedSimpleReturn": 8.2861
+        "combinedCagr": 1.2126,
+        "combinedSimpleReturn": 10.9469
       },
       "all_without": {
         "tickers": [
@@ -690,161 +690,161 @@
           "BE",
           "STX",
           "LITE",
-          "SYRE"
+          "MRNA"
         ],
         "strategies": [
           "rsi30",
           "rsi30",
           "rsi20",
           "ma10",
-          "rsi30"
+          "ma200"
         ],
         "cagrs": [
-          1.6658,
-          1.2664,
-          0.8684,
-          0.7047,
-          0.6809
+          1.8356,
+          1.6009,
+          0.9794,
+          0.8267,
+          0.8203
         ],
         "simpleReturns": [
-          17.7543,
-          10.5449,
-          5.4802,
-          3.9269,
-          3.7244
+          21.5577,
+          16.4231,
+          6.7014,
+          5.0576,
+          4.9948
         ],
-        "combinedCagr": 1.0372,
-        "combinedSimpleReturn": 8.2861
+        "combinedCagr": 1.2126,
+        "combinedSimpleReturn": 10.9469
       },
       "etf_with": {
         "tickers": [
           "091160",
           "381180",
           "390390",
-          "USO",
-          "ARKG"
+          "ARKG",
+          "EWT"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
           "rsi20",
-          "ma200",
-          "rsi30"
+          "rsi30",
+          "rsi20"
         ],
         "cagrs": [
-          0.3934,
-          0.3589,
-          0.3368,
-          0.2508,
-          0.2407
+          0.4362,
+          0.3692,
+          0.3404,
+          0.319,
+          0.3088
         ],
         "simpleReturns": [
-          1.6961,
-          1.5012,
-          1.3816,
-          0.9525,
-          0.9056
+          1.9514,
+          1.5584,
+          1.4008,
+          1.2883,
+          1.2359
         ],
-        "combinedCagr": 0.3161,
-        "combinedSimpleReturn": 1.2874
+        "combinedCagr": 0.3547,
+        "combinedSimpleReturn": 1.4869
       },
       "etf_without": {
         "tickers": [
           "091160",
           "381180",
           "390390",
-          "USO",
-          "ARKG"
+          "ARKG",
+          "EWT"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
           "rsi20",
-          "ma200",
-          "rsi30"
+          "rsi30",
+          "rsi20"
         ],
         "cagrs": [
-          0.3934,
-          0.3589,
-          0.3368,
-          0.2508,
-          0.2407
+          0.4362,
+          0.3692,
+          0.3404,
+          0.319,
+          0.3088
         ],
         "simpleReturns": [
-          1.6961,
-          1.5012,
-          1.3816,
-          0.9525,
-          0.9056
+          1.9514,
+          1.5584,
+          1.4008,
+          1.2883,
+          1.2359
         ],
-        "combinedCagr": 0.3161,
-        "combinedSimpleReturn": 1.2874
+        "combinedCagr": 0.3547,
+        "combinedSimpleReturn": 1.4869
       }
     },
     "4yr": {
       "all_with": {
         "tickers": [
           "SYRE",
-          "AXTI",
           "BE",
+          "AXTI",
           "STX",
-          "APP"
+          "LITE"
         ],
         "strategies": [
           "rsi20",
+          "rsi20",
           "rsi30",
           "rsi20",
-          "rsi20",
-          "daily"
+          "rsi30"
         ],
         "cagrs": [
-          1.1158,
-          0.9871,
-          0.9124,
-          0.598,
-          0.5821
+          1.1697,
+          1.1208,
+          1.0837,
+          0.6681,
+          0.6594
         ],
         "simpleReturns": [
-          18.8366,
-          14.4453,
-          12.2579,
-          5.4785,
-          5.2253
+          20.9723,
+          19.0661,
+          17.6986,
+          6.6992,
+          6.5411
         ],
-        "combinedCagr": 0.8391,
-        "combinedSimpleReturn": 11.2487
+        "combinedCagr": 0.9403,
+        "combinedSimpleReturn": 14.1955
       },
       "all_without": {
         "tickers": [
           "SYRE",
-          "AXTI",
           "BE",
+          "AXTI",
           "STX",
-          "APP"
+          "LITE"
         ],
         "strategies": [
           "rsi20",
+          "rsi20",
           "rsi30",
           "rsi20",
-          "rsi20",
-          "daily"
+          "rsi30"
         ],
         "cagrs": [
-          1.1158,
-          0.9871,
-          0.9124,
-          0.598,
-          0.5821
+          1.1697,
+          1.1208,
+          1.0837,
+          0.6681,
+          0.6594
         ],
         "simpleReturns": [
-          18.8366,
-          14.4453,
-          12.2579,
-          5.4785,
-          5.2253
+          20.9723,
+          19.0661,
+          17.6986,
+          6.6992,
+          6.5411
         ],
-        "combinedCagr": 0.8391,
-        "combinedSimpleReturn": 11.2487
+        "combinedCagr": 0.9403,
+        "combinedSimpleReturn": 14.1955
       },
       "etf_with": {
         "tickers": [
@@ -852,73 +852,73 @@
           "UGL",
           "381180",
           "390390",
-          "BITO"
+          "SOXL"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
           "rsi20",
           "rsi20",
-          "ma200"
+          "rsi30"
         ],
         "cagrs": [
-          0.2823,
-          0.2606,
-          0.2584,
-          0.243,
-          0.21
+          0.3117,
+          0.3038,
+          0.2655,
+          0.2455,
+          0.2415
         ],
         "simpleReturns": [
-          1.6961,
-          1.5174,
-          1.5012,
-          1.3816,
-          1.1383
+          1.9514,
+          1.8811,
+          1.5584,
+          1.4008,
+          1.3698
         ],
-        "combinedCagr": 0.2509,
-        "combinedSimpleReturn": 1.4469
+        "combinedCagr": 0.2736,
+        "combinedSimpleReturn": 1.6323
       },
       "etf_without": {
         "tickers": [
           "091160",
           "381180",
           "390390",
-          "BITO",
-          "USO"
+          "HACK",
+          "EWT"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
           "rsi20",
-          "ma200",
-          "ma200"
+          "rsi30",
+          "rsi20"
         ],
         "cagrs": [
-          0.2823,
-          0.2584,
-          0.243,
-          0.21,
-          0.1895
+          0.3117,
+          0.2655,
+          0.2455,
+          0.234,
+          0.2235
         ],
         "simpleReturns": [
-          1.6961,
-          1.5012,
-          1.3816,
-          1.1383,
-          0.9974
+          1.9514,
+          1.5584,
+          1.4008,
+          1.3134,
+          1.2358
         ],
-        "combinedCagr": 0.2366,
-        "combinedSimpleReturn": 1.3429
+        "combinedCagr": 0.256,
+        "combinedSimpleReturn": 1.4919
       }
     },
     "5yr": {
       "all_with": {
         "tickers": [
           "SYRE",
-          "VRT",
           "BE",
+          "VRT",
           "AXTI",
-          "WDC"
+          "PLTR"
         ],
         "strategies": [
           "rsi20",
@@ -928,29 +928,29 @@
           "rsi20"
         ],
         "cagrs": [
-          0.807,
-          0.6916,
-          0.6705,
-          0.6527,
-          0.6085
+          0.8533,
+          0.8169,
+          0.7414,
+          0.7168,
+          0.6781
         ],
         "simpleReturns": [
-          18.1352,
-          12.767,
-          11.9314,
-          11.2579,
-          9.708
+          20.7085,
+          18.6641,
+          14.909,
+          13.8225,
+          12.2284
         ],
-        "combinedCagr": 0.6861,
-        "combinedSimpleReturn": 12.7599
+        "combinedCagr": 0.7613,
+        "combinedSimpleReturn": 16.0665
       },
       "all_without": {
         "tickers": [
           "SYRE",
-          "VRT",
           "BE",
+          "VRT",
           "AXTI",
-          "WDC"
+          "PLTR"
         ],
         "strategies": [
           "rsi20",
@@ -960,95 +960,95 @@
           "rsi20"
         ],
         "cagrs": [
-          0.807,
-          0.6916,
-          0.6705,
-          0.6527,
-          0.6085
+          0.8533,
+          0.8169,
+          0.7414,
+          0.7168,
+          0.6781
         ],
         "simpleReturns": [
-          18.1352,
-          12.767,
-          11.9314,
-          11.2579,
-          9.708
+          20.7085,
+          18.6641,
+          14.909,
+          13.8225,
+          12.2284
         ],
-        "combinedCagr": 0.6861,
-        "combinedSimpleReturn": 12.7599
+        "combinedCagr": 0.7613,
+        "combinedSimpleReturn": 16.0665
       },
       "etf_with": {
         "tickers": [
-          "091160",
           "EWY",
+          "091160",
           "USD",
-          "BITO",
-          "UGL"
+          "UGL",
+          "SOXL"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
-          "ma200",
-          "ma200",
-          "rsi20"
+          "ma10",
+          "rsi20",
+          "rsi30"
         ],
         "cagrs": [
-          0.2373,
-          0.2319,
-          0.224,
-          0.2084,
-          0.2033
+          0.278,
+          0.2598,
+          0.2586,
+          0.2363,
+          0.212
         ],
         "simpleReturns": [
-          1.8927,
-          1.8297,
-          1.7404,
-          1.5715,
-          1.5174
+          2.3995,
+          2.1646,
+          2.1494,
+          1.881,
+          1.6089
         ],
-        "combinedCagr": 0.221,
-        "combinedSimpleReturn": 1.7103
+        "combinedCagr": 0.2489,
+        "combinedSimpleReturn": 2.0407
       },
       "etf_without": {
         "tickers": [
-          "091160",
           "EWY",
-          "BITO",
+          "091160",
           "381180",
-          "390390"
+          "HACK",
+          "EWT"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
-          "ma200",
           "rsi20",
+          "rsi30",
           "rsi20"
         ],
         "cagrs": [
-          0.2373,
-          0.2319,
-          0.2084,
-          0.2018,
-          0.19
+          0.278,
+          0.2598,
+          0.2072,
+          0.2024,
+          0.1933
         ],
         "simpleReturns": [
-          1.8927,
-          1.8297,
-          1.5715,
-          1.5012,
-          1.3816
+          2.3995,
+          2.1646,
+          1.5584,
+          1.508,
+          1.4144
         ],
-        "combinedCagr": 0.2139,
-        "combinedSimpleReturn": 1.6353
+        "combinedCagr": 0.2281,
+        "combinedSimpleReturn": 1.809
       }
     },
     "6yr": {
       "all_with": {
         "tickers": [
-          "VRT",
           "BE",
+          "VRT",
+          "PLTR",
           "SYRE",
-          "WDC",
-          "PLTR"
+          "WDC"
         ],
         "strategies": [
           "rsi20",
@@ -1058,29 +1058,29 @@
           "rsi20"
         ],
         "cagrs": [
-          0.5454,
-          0.5111,
-          0.5044,
-          0.4858,
-          0.4836
+          0.62,
+          0.5824,
+          0.5379,
+          0.5337,
+          0.5337
         ],
         "simpleReturns": [
-          12.5486,
-          10.8448,
-          10.5359,
-          9.708,
-          9.6128
+          16.966,
+          14.6126,
+          12.1596,
+          11.9449,
+          11.9443
         ],
-        "combinedCagr": 0.5061,
-        "combinedSimpleReturn": 10.65
+        "combinedCagr": 0.5615,
+        "combinedSimpleReturn": 13.5255
       },
       "all_without": {
         "tickers": [
-          "VRT",
           "BE",
+          "VRT",
+          "PLTR",
           "SYRE",
-          "WDC",
-          "PLTR"
+          "WDC"
         ],
         "strategies": [
           "rsi20",
@@ -1090,85 +1090,85 @@
           "rsi20"
         ],
         "cagrs": [
-          0.5454,
-          0.5111,
-          0.5044,
-          0.4858,
-          0.4836
+          0.62,
+          0.5824,
+          0.5379,
+          0.5337,
+          0.5337
         ],
         "simpleReturns": [
-          12.5486,
-          10.8448,
-          10.5359,
-          9.708,
-          9.6128
+          16.966,
+          14.6126,
+          12.1596,
+          11.9449,
+          11.9443
         ],
-        "combinedCagr": 0.5061,
-        "combinedSimpleReturn": 10.65
+        "combinedCagr": 0.5615,
+        "combinedSimpleReturn": 13.5255
       },
       "etf_with": {
         "tickers": [
           "USD",
-          "091160",
           "EWY",
+          "091160",
           "UGL",
           "SMH"
         ],
         "strategies": [
-          "daily",
+          "ma50",
           "rsi20",
           "rsi20",
           "rsi20",
           "daily"
         ],
         "cagrs": [
-          0.2025,
-          0.1934,
-          0.1897,
-          0.1667,
-          0.1534
+          0.2302,
+          0.2267,
+          0.2116,
+          0.1933,
+          0.1708
         ],
         "simpleReturns": [
-          2.0166,
-          1.8819,
-          1.8297,
-          1.5174,
-          1.3508
+          2.457,
+          2.3995,
+          2.1554,
+          1.881,
+          1.5701
         ],
-        "combinedCagr": 0.1811,
-        "combinedSimpleReturn": 1.7193
+        "combinedCagr": 0.2065,
+        "combinedSimpleReturn": 2.0926
       },
       "etf_without": {
         "tickers": [
-          "091160",
           "EWY",
+          "091160",
           "SMH",
-          "USO",
-          "EWT"
+          "EWT",
+          "HACK"
         ],
         "strategies": [
           "rsi20",
           "rsi20",
           "daily",
-          "ma200",
-          "rsi20"
+          "rsi20",
+          "rsi30"
         ],
         "cagrs": [
-          0.1934,
-          0.1897,
-          0.1534,
-          0.1411,
-          0.1335
+          0.2267,
+          0.2116,
+          0.1708,
+          0.1686,
+          0.1649
         ],
         "simpleReturns": [
-          1.8819,
-          1.8297,
-          1.3508,
-          1.204,
-          1.1182
+          2.3995,
+          2.1554,
+          1.5701,
+          1.5417,
+          1.4941
         ],
-        "combinedCagr": 0.1622,
-        "combinedSimpleReturn": 1.4769
+        "combinedCagr": 0.1885,
+        "combinedSimpleReturn": 1.8321
       }
     },
     "7yr": {
@@ -1178,7 +1178,7 @@
           "FTAI",
           "000660",
           "VRT",
-          "ATI"
+          "BE"
         ],
         "strategies": [
           "rsi20",
@@ -1188,21 +1188,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.6061,
-          0.526,
-          0.4902,
-          0.4839,
-          0.454
+          0.6517,
+          0.5662,
+          0.5157,
+          0.5112,
+          0.502
         ],
         "simpleReturns": [
-          26.3945,
-          18.1613,
-          15.2342,
-          14.7623,
-          12.6717
+          32.3182,
+          21.9808,
+          17.2782,
+          16.9002,
+          16.1566
         ],
-        "combinedCagr": 0.512,
-        "combinedSimpleReturn": 17.4448
+        "combinedCagr": 0.5494,
+        "combinedSimpleReturn": 20.9268
       },
       "all_without": {
         "tickers": [
@@ -1210,7 +1210,7 @@
           "FTAI",
           "000660",
           "VRT",
-          "ATI"
+          "BE"
         ],
         "strategies": [
           "rsi20",
@@ -1220,61 +1220,61 @@
           "rsi20"
         ],
         "cagrs": [
-          0.6061,
-          0.526,
-          0.4902,
-          0.4839,
-          0.454
+          0.6517,
+          0.5662,
+          0.5157,
+          0.5112,
+          0.502
         ],
         "simpleReturns": [
-          26.3945,
-          18.1613,
-          15.2342,
-          14.7623,
-          12.6717
+          32.3182,
+          21.9808,
+          17.2782,
+          16.9002,
+          16.1566
         ],
-        "combinedCagr": 0.512,
-        "combinedSimpleReturn": 17.4448
+        "combinedCagr": 0.5494,
+        "combinedSimpleReturn": 20.9268
       },
       "etf_with": {
         "tickers": [
+          "URNM",
           "USD",
           "102110",
           "069500",
-          "SLV",
-          "EWI"
+          "SLV"
         ],
         "strategies": [
+          "rsi20",
           "ma10",
           "rsi20",
           "rsi20",
-          "rsi20",
           "rsi20"
         ],
         "cagrs": [
-          0.2184,
-          0.2071,
-          0.2055,
-          0.1751,
-          0.1654
+          0.2589,
+          0.2418,
+          0.2205,
+          0.219,
+          0.1957
         ],
         "simpleReturns": [
-          2.9747,
-          2.7254,
-          2.6902,
-          2.0875,
-          1.9132
+          3.997,
+          3.5419,
+          3.0236,
+          2.9885,
+          2.4852
         ],
-        "combinedCagr": 0.1943,
-        "combinedSimpleReturn": 2.4782
+        "combinedCagr": 0.2272,
+        "combinedSimpleReturn": 3.2072
       },
       "etf_without": {
         "tickers": [
+          "URNM",
           "102110",
           "069500",
           "SLV",
-          "EWI",
-          "091160"
+          "EWY"
         ],
         "strategies": [
           "rsi20",
@@ -1284,21 +1284,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.2071,
-          0.2055,
-          0.1751,
-          0.1654,
-          0.1629
+          0.2589,
+          0.2205,
+          0.219,
+          0.1957,
+          0.1914
         ],
         "simpleReturns": [
-          2.7254,
-          2.6902,
-          2.0875,
-          1.9132,
-          1.8706
+          3.997,
+          3.0236,
+          2.9885,
+          2.4852,
+          2.3995
         ],
-        "combinedCagr": 0.1832,
-        "combinedSimpleReturn": 2.2574
+        "combinedCagr": 0.2171,
+        "combinedSimpleReturn": 2.9788
       }
     },
     "8yr": {
@@ -1308,7 +1308,7 @@
           "STRL",
           "VRT",
           "FTAI",
-          "000660"
+          "HUT"
         ],
         "strategies": [
           "rsi20",
@@ -1318,21 +1318,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.5165,
-          0.5138,
-          0.4562,
-          0.4428,
-          0.4177
+          0.5665,
+          0.5514,
+          0.4812,
+          0.4755,
+          0.4483
         ],
         "simpleReturns": [
-          26.7827,
-          26.3945,
-          19.0901,
-          17.6681,
-          15.225
+          34.9998,
+          32.3182,
+          22.0217,
+          21.3266,
+          18.2447
         ],
-        "combinedCagr": 0.4694,
-        "combinedSimpleReturn": 21.0321
+        "combinedCagr": 0.5046,
+        "combinedSimpleReturn": 25.7822
       },
       "all_without": {
         "tickers": [
@@ -1340,7 +1340,7 @@
           "STRL",
           "VRT",
           "FTAI",
-          "000660"
+          "HUT"
         ],
         "strategies": [
           "rsi20",
@@ -1350,21 +1350,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.5165,
-          0.5138,
-          0.4562,
-          0.4428,
-          0.4177
+          0.5665,
+          0.5514,
+          0.4812,
+          0.4755,
+          0.4483
         ],
         "simpleReturns": [
-          26.7827,
-          26.3945,
-          19.0901,
-          17.6681,
-          15.225
+          34.9998,
+          32.3182,
+          22.0217,
+          21.3266,
+          18.2447
         ],
-        "combinedCagr": 0.4694,
-        "combinedSimpleReturn": 21.0321
+        "combinedCagr": 0.5046,
+        "combinedSimpleReturn": 25.7822
       },
       "etf_with": {
         "tickers": [
@@ -1382,21 +1382,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.244,
-          0.2313,
-          0.1919,
-          0.1787,
-          0.1773
+          0.2597,
+          0.2517,
+          0.2069,
+          0.19,
+          0.1887
         ],
         "simpleReturns": [
-          4.7134,
-          4.2646,
-          3.062,
-          2.7155,
-          2.6806
+          5.3169,
+          5.0034,
+          3.4869,
+          3.0111,
+          2.9763
         ],
-        "combinedCagr": 0.2046,
-        "combinedSimpleReturn": 3.4872
+        "combinedCagr": 0.2194,
+        "combinedSimpleReturn": 3.9589
       },
       "etf_without": {
         "tickers": [
@@ -1414,21 +1414,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.1919,
-          0.1787,
-          0.1773,
-          0.1675,
-          0.1544
+          0.2069,
+          0.19,
+          0.1887,
+          0.1802,
+          0.1715
         ],
         "simpleReturns": [
-          3.062,
-          2.7155,
-          2.6806,
-          2.4431,
-          2.1467
+          3.4869,
+          3.0111,
+          2.9763,
+          2.7529,
+          2.5391
         ],
-        "combinedCagr": 0.174,
-        "combinedSimpleReturn": 2.6096
+        "combinedCagr": 0.1875,
+        "combinedSimpleReturn": 2.9533
       }
     },
     "9yr": {
@@ -1448,21 +1448,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.4469,
-          0.4453,
-          0.3811,
-          0.3634,
-          0.3364
+          0.4886,
+          0.4771,
+          0.4088,
+          0.3815,
+          0.3733
         ],
         "simpleReturns": [
-          26.6748,
-          26.3945,
-          17.2179,
-          15.2237,
-          12.5469
+          34.7262,
+          32.3182,
+          20.7665,
+          17.2644,
+          16.3061
         ],
-        "combinedCagr": 0.3946,
-        "combinedSimpleReturn": 19.6116
+        "combinedCagr": 0.4258,
+        "combinedSimpleReturn": 24.2763
       },
       "all_without": {
         "tickers": [
@@ -1480,21 +1480,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.4469,
-          0.4453,
-          0.3811,
-          0.3634,
-          0.3364
+          0.4886,
+          0.4771,
+          0.4088,
+          0.3815,
+          0.3733
         ],
         "simpleReturns": [
-          26.6748,
-          26.3945,
-          17.2179,
-          15.2237,
-          12.5469
+          34.7262,
+          32.3182,
+          20.7665,
+          17.2644,
+          16.3061
         ],
-        "combinedCagr": 0.3946,
-        "combinedSimpleReturn": 19.6116
+        "combinedCagr": 0.4258,
+        "combinedSimpleReturn": 24.2763
       },
       "etf_with": {
         "tickers": [
@@ -1512,29 +1512,29 @@
           "rsi20"
         ],
         "cagrs": [
-          0.2254,
-          0.1915,
-          0.1889,
-          0.1814,
-          0.1671
+          0.2443,
+          0.2108,
+          0.2083,
+          0.1949,
+          0.1923
         ],
         "simpleReturns": [
-          5.2172,
-          3.8319,
-          3.7372,
-          3.473,
-          3.0117
+          6.1309,
+          4.5807,
+          4.4783,
+          3.9572,
+          3.8598
         ],
-        "combinedCagr": 0.1909,
-        "combinedSimpleReturn": 3.8542
+        "combinedCagr": 0.2101,
+        "combinedSimpleReturn": 4.6014
       },
       "etf_without": {
         "tickers": [
           "GDX",
           "SMH",
+          "HACK",
           "069500",
-          "102110",
-          "PAVE"
+          "102110"
         ],
         "strategies": [
           "rsi20",
@@ -1544,21 +1544,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.1671,
-          0.1664,
-          0.156,
-          0.1535,
-          0.1462
+          0.1923,
+          0.178,
+          0.1727,
+          0.1659,
+          0.1635
         ],
         "simpleReturns": [
-          3.0117,
-          2.9899,
-          2.6793,
-          2.6108,
-          2.4099
+          3.8598,
+          3.3596,
+          3.1859,
+          2.9748,
+          2.901
         ],
-        "combinedCagr": 0.1579,
-        "combinedSimpleReturn": 2.7403
+        "combinedCagr": 0.1745,
+        "combinedSimpleReturn": 3.2562
       }
     },
     "10yr": {
@@ -1578,21 +1578,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.3945,
-          0.3931,
-          0.336,
-          0.3218,
-          0.2982
+          0.4305,
+          0.4205,
+          0.3599,
+          0.3376,
+          0.3304
         ],
         "simpleReturns": [
-          26.6709,
-          26.3945,
-          17.0406,
-          15.2232,
-          12.5469
+          34.7208,
+          32.3182,
+          20.5478,
+          17.2639,
+          16.3062
         ],
-        "combinedCagr": 0.3487,
-        "combinedSimpleReturn": 19.5752
+        "combinedCagr": 0.3758,
+        "combinedSimpleReturn": 24.2314
       },
       "all_without": {
         "tickers": [
@@ -1610,61 +1610,61 @@
           "rsi20"
         ],
         "cagrs": [
-          0.3945,
-          0.3931,
-          0.336,
-          0.3218,
-          0.2982
+          0.4305,
+          0.4205,
+          0.3599,
+          0.3376,
+          0.3304
         ],
         "simpleReturns": [
-          26.6709,
-          26.3945,
-          17.0406,
-          15.2232,
-          12.5469
+          34.7208,
+          32.3182,
+          20.5478,
+          17.2639,
+          16.3062
         ],
-        "combinedCagr": 0.3487,
-        "combinedSimpleReturn": 19.5752
+        "combinedCagr": 0.3758,
+        "combinedSimpleReturn": 24.2314
       },
       "etf_with": {
         "tickers": [
           "USD",
           "SPXL",
           "UPRO",
-          "SMH",
-          "TECL"
+          "TECL",
+          "SMH"
         ],
         "strategies": [
           "ma10",
           "rsi20",
           "rsi20",
-          "daily",
-          "ma10"
+          "ma10",
+          "daily"
         ],
         "cagrs": [
-          0.2261,
-          0.1709,
-          0.1686,
-          0.1662,
-          0.1619
+          0.2425,
+          0.1878,
+          0.1856,
+          0.1816,
+          0.1765
         ],
         "simpleReturns": [
-          6.6551,
-          3.8319,
-          3.7372,
-          3.6438,
-          3.4756
+          7.7424,
+          4.5807,
+          4.4783,
+          4.2948,
+          4.0707
         ],
-        "combinedCagr": 0.1787,
-        "combinedSimpleReturn": 4.2687
+        "combinedCagr": 0.1948,
+        "combinedSimpleReturn": 5.0334
       },
       "etf_without": {
         "tickers": [
           "SMH",
           "GDX",
+          "HACK",
           "069500",
-          "102110",
-          "SCHG"
+          "102110"
         ],
         "strategies": [
           "daily",
@@ -1674,21 +1674,21 @@
           "rsi20"
         ],
         "cagrs": [
-          0.1662,
-          0.1493,
-          0.1393,
-          0.1356,
-          0.1301
+          0.1765,
+          0.1715,
+          0.1541,
+          0.1481,
+          0.1444
         ],
         "simpleReturns": [
-          3.6438,
-          3.0114,
-          2.6787,
-          2.5619,
-          2.3927
+          4.0707,
+          3.8594,
+          3.1859,
+          2.9742,
+          2.8466
         ],
-        "combinedCagr": 0.1441,
-        "combinedSimpleReturn": 2.8577
+        "combinedCagr": 0.1589,
+        "combinedSimpleReturn": 3.3874
       }
     }
   }
