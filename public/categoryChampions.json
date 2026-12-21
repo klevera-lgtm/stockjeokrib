@@ -1,130 +1,130 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-21",
   "strategy": "daily",
   "overall": {
     "years": 5,
     "top": [
       {
         "ticker": "BE",
-        "return": 919.1,
-        "cagr": 59.3,
+        "return": 899.9,
+        "cagr": 58.7,
         "mdd": -58.5
       },
       {
         "ticker": "PLTR",
-        "return": 776.9,
-        "cagr": 54.5,
+        "return": 899,
+        "cagr": 58.6,
         "mdd": -47.3
       },
       {
+        "ticker": "MU",
+        "return": 728.4,
+        "cagr": 52.8,
+        "mdd": -50.6
+      },
+      {
         "ticker": "000660",
-        "return": 678,
-        "cagr": 50.9,
+        "return": 652.8,
+        "cagr": 49.9,
         "mdd": -64.3
       },
       {
-        "ticker": "MU",
-        "return": 653.2,
-        "cagr": 49.9,
-        "mdd": -50.6
-      },
-      {
-        "ticker": "RKLB",
-        "return": 588.1,
-        "cagr": 47.2,
-        "mdd": -69.4
-      },
-      {
         "ticker": "WDC",
-        "return": 546.6,
-        "cagr": 45.4,
+        "return": 642.1,
+        "cagr": 49.4,
         "mdd": -64.7
       },
       {
+        "ticker": "RKLB",
+        "return": 634.3,
+        "cagr": 49.1,
+        "mdd": -69.4
+      },
+      {
         "ticker": "AAOI",
-        "return": 526.3,
-        "cagr": 44.5,
-        "mdd": -85.1
+        "return": 460.7,
+        "cagr": 41.3,
+        "mdd": -85.8
       },
       {
         "ticker": "GH",
-        "return": 303.7,
-        "cagr": 32.3,
-        "mdd": -50.6
-      },
-      {
-        "ticker": "NTRA",
-        "return": 286.1,
-        "cagr": 31.1,
-        "mdd": -39.2
+        "return": 331.7,
+        "cagr": 34.1,
+        "mdd": -49.9
       },
       {
         "ticker": "HOOD",
-        "return": 283.8,
-        "cagr": 30.9,
+        "return": 304.3,
+        "cagr": 32.3,
         "mdd": -57.4
+      },
+      {
+        "ticker": "NTRA",
+        "return": 292.5,
+        "cagr": 31.5,
+        "mdd": -37.1
       }
     ],
     "worst": [
       {
-        "ticker": "NIO",
-        "return": -61.8,
-        "cagr": -17.6,
-        "mdd": -56.7
+        "ticker": "MARA",
+        "return": -57.6,
+        "cagr": -15.8,
+        "mdd": -73.4
       },
       {
-        "ticker": "MARA",
-        "return": -58.1,
-        "cagr": -16,
-        "mdd": -69.9
+        "ticker": "NIO",
+        "return": -56.8,
+        "cagr": -15.5,
+        "mdd": -58
       },
       {
         "ticker": "NKE",
-        "return": -53,
-        "cagr": -14,
-        "mdd": -33
-      },
-      {
-        "ticker": "ITA",
-        "return": -45.2,
-        "cagr": -11.4,
-        "mdd": -72.6
+        "return": -56.4,
+        "cagr": -15.3,
+        "mdd": -32.9
       },
       {
         "ticker": "ADBE",
-        "return": -42.1,
-        "cagr": -10.4,
-        "mdd": -40.7
+        "return": -45.2,
+        "cagr": -11.3,
+        "mdd": -40.5
       },
       {
-        "ticker": "051910",
-        "return": -40.9,
-        "cagr": -10,
-        "mdd": -46.8
+        "ticker": "ITA",
+        "return": -44.9,
+        "cagr": -11.3,
+        "mdd": -72.6
       },
       {
         "ticker": "EIDO",
-        "return": -39.3,
-        "cagr": -9.5,
-        "mdd": -37.5
+        "return": -42.6,
+        "cagr": -10.5,
+        "mdd": -37.4
       },
       {
         "ticker": "035720",
-        "return": -39.2,
-        "cagr": -9.5,
-        "mdd": -44.2
+        "return": -41,
+        "cagr": -10,
+        "mdd": -44.1
       },
       {
-        "ticker": "305720",
-        "return": -28.2,
+        "ticker": "051910",
+        "return": -28,
         "cagr": -6.4,
-        "mdd": -46.1
+        "mdd": -46.8
       },
       {
-        "ticker": "SOXX",
-        "return": -27.9,
-        "cagr": -6.4,
-        "mdd": -80.4
+        "ticker": "035420",
+        "return": -27.4,
+        "cagr": -6.2,
+        "mdd": -41.6
+      },
+      {
+        "ticker": "CRM",
+        "return": -26.2,
+        "cagr": -5.9,
+        "mdd": -40.8
       }
     ]
   },
@@ -133,19 +133,19 @@
     "ranking": [
       {
         "ticker": "SGOV",
-        "return": 9,
+        "return": 8.6,
         "cagr": 1.7,
         "mdd": -0.2
       },
       {
         "ticker": "SHY",
-        "return": 6,
-        "cagr": 1.2,
-        "mdd": -0.5
+        "return": 5.8,
+        "cagr": 1.1,
+        "mdd": -0.4
       },
       {
         "ticker": "BND",
-        "return": 3.7,
+        "return": 3.6,
         "cagr": 0.7,
         "mdd": -1.9
       },
@@ -157,39 +157,39 @@
       },
       {
         "ticker": "IEF",
-        "return": 0.9,
+        "return": 1,
         "cagr": 0.2,
         "mdd": -2.8
       },
       {
         "ticker": "HYG",
-        "return": 10.6,
-        "cagr": 2,
+        "return": 10,
+        "cagr": 1.9,
         "mdd": -3.5
       },
       {
         "ticker": "TLT",
-        "return": -9.1,
+        "return": -9,
         "cagr": -1.9,
         "mdd": -6.4
       },
       {
         "ticker": "PFF",
-        "return": -1.3,
-        "cagr": -0.3,
+        "return": -1.8,
+        "cagr": -0.4,
         "mdd": -8.1
       },
       {
         "ticker": "XLP",
-        "return": 26.6,
-        "cagr": 4.8,
+        "return": 21.6,
+        "cagr": 4,
         "mdd": -8.6
       },
       {
         "ticker": "088980",
-        "return": -5.6,
-        "cagr": -1.2,
-        "mdd": -8.7
+        "return": -6.8,
+        "cagr": -1.4,
+        "mdd": -8.6
       }
     ]
   },
@@ -201,53 +201,53 @@
       "ranking": [
         {
           "ticker": "BE",
-          "return": 919.1,
-          "cagr": 59.3
+          "return": 899.9,
+          "cagr": 58.7
         },
         {
           "ticker": "PLTR",
-          "return": 776.9,
-          "cagr": 54.5
+          "return": 899,
+          "cagr": 58.6
         },
         {
           "ticker": "MU",
-          "return": 653.2,
-          "cagr": 49.9
-        },
-        {
-          "ticker": "RKLB",
-          "return": 588.1,
-          "cagr": 47.2
+          "return": 728.4,
+          "cagr": 52.8
         },
         {
           "ticker": "WDC",
-          "return": 546.6,
-          "cagr": 45.4
+          "return": 642.1,
+          "cagr": 49.4
+        },
+        {
+          "ticker": "RKLB",
+          "return": 634.3,
+          "cagr": 49.1
         },
         {
           "ticker": "AAOI",
-          "return": 526.3,
-          "cagr": 44.5
+          "return": 460.7,
+          "cagr": 41.3
         },
         {
           "ticker": "GH",
-          "return": 303.7,
+          "return": 331.7,
+          "cagr": 34.1
+        },
+        {
+          "ticker": "HOOD",
+          "return": 304.3,
           "cagr": 32.3
         },
         {
           "ticker": "NTRA",
-          "return": 286.1,
-          "cagr": 31.1
-        },
-        {
-          "ticker": "HOOD",
-          "return": 283.8,
-          "cagr": 30.9
+          "return": 292.5,
+          "cagr": 31.5
         },
         {
           "ticker": "AMD",
-          "return": 246.1,
-          "cagr": 28.3
+          "return": 291.4,
+          "cagr": 31.5
         }
       ]
     },
@@ -258,53 +258,53 @@
       "ranking": [
         {
           "ticker": "QQQM",
-          "return": 55.8,
-          "cagr": 9.3
+          "return": 60.7,
+          "cagr": 10
         },
         {
           "ticker": "QQQ",
-          "return": 55.5,
-          "cagr": 9.3
+          "return": 60.5,
+          "cagr": 10
         },
         {
           "ticker": "SCHG",
-          "return": 49.2,
-          "cagr": 8.3
+          "return": 51.7,
+          "cagr": 8.7
         },
         {
           "ticker": "VUG",
-          "return": 46.5,
-          "cagr": 8
+          "return": 49.6,
+          "cagr": 8.4
         },
         {
           "ticker": "VOO",
-          "return": 45.7,
-          "cagr": 7.8
-        },
-        {
-          "ticker": "IVV",
-          "return": 45.7,
-          "cagr": 7.8
-        },
-        {
-          "ticker": "SPY",
           "return": 45.5,
           "cagr": 7.8
         },
         {
-          "ticker": "VTI",
+          "ticker": "IVV",
           "return": 44.9,
           "cagr": 7.7
         },
         {
-          "ticker": "RSP",
-          "return": 37,
-          "cagr": 6.5
+          "ticker": "SPY",
+          "return": 44.8,
+          "cagr": 7.7
         },
         {
-          "ticker": "COWZ",
-          "return": 36.3,
-          "cagr": 6.4
+          "ticker": "VTI",
+          "return": 44.3,
+          "cagr": 7.6
+        },
+        {
+          "ticker": "RSP",
+          "return": 33.7,
+          "cagr": 6
+        },
+        {
+          "ticker": "VB",
+          "return": 31.3,
+          "cagr": 5.6
         }
       ]
     },
@@ -315,33 +315,33 @@
       "ranking": [
         {
           "ticker": "HACK",
-          "return": 126.4,
-          "cagr": 17.8
+          "return": 134.8,
+          "cagr": 18.7
         },
         {
           "ticker": "VGT",
-          "return": 67.8,
-          "cagr": 10.9
+          "return": 73,
+          "cagr": 11.6
         },
         {
           "ticker": "XLK",
-          "return": 65.7,
-          "cagr": 10.7
-        },
-        {
-          "ticker": "WCLD",
-          "return": 33.3,
-          "cagr": 5.9
+          "return": 72.6,
+          "cagr": 11.6
         },
         {
           "ticker": "IGV",
-          "return": 29.7,
+          "return": 34,
+          "cagr": 6
+        },
+        {
+          "ticker": "WCLD",
+          "return": 30.2,
           "cagr": 5.4
         },
         {
           "ticker": "BOTZ",
-          "return": 6,
-          "cagr": 1.2
+          "return": 8.4,
+          "cagr": 1.6
         }
       ]
     },
@@ -352,18 +352,18 @@
       "ranking": [
         {
           "ticker": "CHAT",
-          "return": 51.1,
-          "cagr": 14.8
+          "return": 61.7,
+          "cagr": 17.4
         },
         {
           "ticker": "AIQ",
-          "return": 31.8,
-          "cagr": 9.7
+          "return": 37.4,
+          "cagr": 11.2
         },
         {
           "ticker": "ROBO",
-          "return": 10.6,
-          "cagr": 3.4
+          "return": 13.4,
+          "cagr": 4.3
         }
       ]
     },
@@ -374,33 +374,33 @@
       "ranking": [
         {
           "ticker": "ETHA",
-          "return": 85.6,
-          "cagr": 86.9
+          "return": 79.2,
+          "cagr": 80.4
         },
         {
           "ticker": "BITO",
-          "return": 26.4,
-          "cagr": 26.8
+          "return": 18.4,
+          "cagr": 18.6
         },
         {
           "ticker": "BSOL",
-          "return": -29,
-          "cagr": -29.3
+          "return": -32.4,
+          "cagr": -32.7
         },
         {
           "ticker": "IBIT",
-          "return": -33.5,
-          "cagr": -33.9
+          "return": -35.8,
+          "cagr": -36.2
         },
         {
           "ticker": "FBTC",
-          "return": -33.5,
-          "cagr": -33.8
+          "return": -35.8,
+          "cagr": -36.2
         },
         {
           "ticker": "BITX",
-          "return": -61.3,
-          "cagr": -61.7
+          "return": -63.6,
+          "cagr": -64
         }
       ]
     },
@@ -411,18 +411,18 @@
       "ranking": [
         {
           "ticker": "URA",
-          "return": 17.9,
+          "return": 18.2,
           "cagr": 3.4
         },
         {
           "ticker": "NLR",
-          "return": 15,
-          "cagr": 2.8
+          "return": 17,
+          "cagr": 3.2
         },
         {
           "ticker": "URNM",
-          "return": -4.6,
-          "cagr": -0.9
+          "return": -2.8,
+          "cagr": -0.6
         }
       ]
     },
@@ -433,53 +433,53 @@
       "ranking": [
         {
           "ticker": "USD",
-          "return": 213.2,
-          "cagr": 25.7
+          "return": 259.1,
+          "cagr": 29.2
         },
         {
           "ticker": "TQQQ",
-          "return": 105.3,
-          "cagr": 15.5
+          "return": 123.7,
+          "cagr": 17.5
         },
         {
-          "ticker": "SPXL",
-          "return": 101.1,
-          "cagr": 15
-        },
-        {
-          "ticker": "TECL",
-          "return": 100.6,
+          "ticker": "QLD",
+          "return": 100.4,
           "cagr": 15
         },
         {
           "ticker": "UPRO",
-          "return": 99.5,
-          "cagr": 14.9
+          "return": 97.8,
+          "cagr": 14.7
         },
         {
-          "ticker": "QLD",
-          "return": 88.8,
-          "cagr": 13.6
-        },
-        {
-          "ticker": "UGL",
-          "return": 76.6,
-          "cagr": 12.1
-        },
-        {
-          "ticker": "SSO",
-          "return": 73.7,
-          "cagr": 11.7
+          "ticker": "SPXL",
+          "return": 89.8,
+          "cagr": 13.7
         },
         {
           "ticker": "SOXL",
-          "return": 51.2,
-          "cagr": 8.6
+          "return": 79.6,
+          "cagr": 12.5
+        },
+        {
+          "ticker": "TECL",
+          "return": 78.8,
+          "cagr": 12.4
+        },
+        {
+          "ticker": "SSO",
+          "return": 72.8,
+          "cagr": 11.6
+        },
+        {
+          "ticker": "UGL",
+          "return": 62,
+          "cagr": 10.2
         },
         {
           "ticker": "UBT",
-          "return": 48.8,
-          "cagr": 8.3
+          "return": 50,
+          "cagr": 8.5
         }
       ]
     },
@@ -489,54 +489,54 @@
       "note": null,
       "ranking": [
         {
-          "ticker": "HDV",
-          "return": 47.9,
-          "cagr": 8.2
+          "ticker": "SPYM",
+          "return": 45,
+          "cagr": 7.7
         },
         {
-          "ticker": "SPYM",
-          "return": 45.8,
-          "cagr": 7.8
+          "ticker": "HDV",
+          "return": 41.6,
+          "cagr": 7.2
         },
         {
           "ticker": "DGRO",
-          "return": 44.8,
-          "cagr": 7.7
-        },
-        {
-          "ticker": "SCHD",
-          "return": 44.5,
-          "cagr": 7.7
-        },
-        {
-          "ticker": "VYM",
-          "return": 40.9,
-          "cagr": 7.1
+          "return": 39.9,
+          "cagr": 7
         },
         {
           "ticker": "VIG",
-          "return": 40.7,
-          "cagr": 7.1
+          "return": 38.2,
+          "cagr": 6.7
         },
         {
-          "ticker": "DVY",
-          "return": 35.8,
-          "cagr": 6.3
+          "ticker": "SCHD",
+          "return": 37.9,
+          "cagr": 6.7
+        },
+        {
+          "ticker": "VYM",
+          "return": 37.3,
+          "cagr": 6.6
         },
         {
           "ticker": "DGRW",
-          "return": 31.8,
-          "cagr": 5.7
+          "return": 31.3,
+          "cagr": 5.6
         },
         {
           "ticker": "DIVO",
-          "return": 31.4,
-          "cagr": 5.6
+          "return": 27.6,
+          "cagr": 5
         },
         {
-          "ticker": "SPYD",
-          "return": 31.3,
-          "cagr": 5.6
+          "ticker": "QYLD",
+          "return": 26.2,
+          "cagr": 4.8
+        },
+        {
+          "ticker": "DVY",
+          "return": 25.9,
+          "cagr": 4.7
         }
       ]
     },
@@ -547,23 +547,23 @@
       "ranking": [
         {
           "ticker": "YMAX",
-          "return": -12.1,
-          "cagr": -12.3
+          "return": -14.6,
+          "cagr": -14.8
         },
         {
           "ticker": "TSLY",
-          "return": -13.3,
-          "cagr": -13.4
+          "return": -18.8,
+          "cagr": -19
         },
         {
           "ticker": "NVDY",
-          "return": -34.9,
-          "cagr": -35.2
+          "return": -34.8,
+          "cagr": -35.1
         },
         {
           "ticker": "MSTY",
-          "return": -58.6,
-          "cagr": -59
+          "return": -59.3,
+          "cagr": -59.8
         }
       ]
     },
@@ -574,53 +574,53 @@
       "ranking": [
         {
           "ticker": "MO",
-          "return": 84,
-          "cagr": 13
+          "return": 76.1,
+          "cagr": 12
         },
         {
           "ticker": "ABBV",
-          "return": 80.1,
-          "cagr": 12.5
+          "return": 76,
+          "cagr": 12
         },
         {
           "ticker": "MMM",
-          "return": 75.5,
-          "cagr": 11.9
+          "return": 69,
+          "cagr": 11.1
         },
         {
           "ticker": "IBM",
-          "return": 64.3,
-          "cagr": 10.5
+          "return": 66.7,
+          "cagr": 10.8
         },
         {
           "ticker": "JNJ",
-          "return": 63.2,
-          "cagr": 10.3
+          "return": 54,
+          "cagr": 9
         },
         {
           "ticker": "XOM",
-          "return": 58.7,
-          "cagr": 9.7
-        },
-        {
-          "ticker": "MAIN",
-          "return": 49.4,
+          "return": 49.3,
           "cagr": 8.4
         },
         {
-          "ticker": "CVX",
-          "return": 44.7,
-          "cagr": 7.7
+          "ticker": "MAIN",
+          "return": 46,
+          "cagr": 7.9
         },
         {
           "ticker": "VZ",
-          "return": 34,
-          "cagr": 6
+          "return": 38.3,
+          "cagr": 6.7
+        },
+        {
+          "ticker": "CVX",
+          "return": 35.9,
+          "cagr": 6.3
         },
         {
           "ticker": "T",
-          "return": 28.5,
-          "cagr": 5.2
+          "return": 31.9,
+          "cagr": 5.7
         }
       ]
     },
@@ -631,53 +631,53 @@
       "ranking": [
         {
           "ticker": "XLK",
-          "return": 65.7,
-          "cagr": 10.7
-        },
-        {
-          "ticker": "XLE",
-          "return": 53.5,
-          "cagr": 9
-        },
-        {
-          "ticker": "XLI",
-          "return": 45.1,
-          "cagr": 7.7
+          "return": 72.6,
+          "cagr": 11.6
         },
         {
           "ticker": "XLC",
-          "return": 41.6,
-          "cagr": 7.2
+          "return": 49,
+          "cagr": 8.3
+        },
+        {
+          "ticker": "XLE",
+          "return": 45.3,
+          "cagr": 7.8
+        },
+        {
+          "ticker": "XLI",
+          "return": 40.5,
+          "cagr": 7.1
         },
         {
           "ticker": "XLF",
-          "return": 40.3,
-          "cagr": 7
-        },
-        {
-          "ticker": "XLV",
-          "return": 36.3,
+          "return": 36,
           "cagr": 6.4
         },
         {
+          "ticker": "XLV",
+          "return": 30.5,
+          "cagr": 5.5
+        },
+        {
           "ticker": "XLY",
-          "return": 31.5,
-          "cagr": 5.6
+          "return": 28.8,
+          "cagr": 5.2
         },
         {
           "ticker": "XLU",
-          "return": 27.8,
-          "cagr": 5
+          "return": 23.3,
+          "cagr": 4.3
         },
         {
           "ticker": "XLP",
-          "return": 26.6,
-          "cagr": 4.8
+          "return": 21.6,
+          "cagr": 4
         },
         {
           "ticker": "XLB",
-          "return": 25.8,
-          "cagr": 4.7
+          "return": 16.9,
+          "cagr": 3.2
         }
       ]
     },
@@ -688,53 +688,53 @@
       "ranking": [
         {
           "ticker": "QTUM",
-          "return": 109.1,
-          "cagr": 15.9
+          "return": 117.1,
+          "cagr": 16.8
         },
         {
           "ticker": "XBI",
-          "return": 76.2,
-          "cagr": 12
+          "return": 69.4,
+          "cagr": 11.1
         },
         {
           "ticker": "ARKX",
-          "return": 55.2,
-          "cagr": 9.2
+          "return": 63.6,
+          "cagr": 10.4
         },
         {
-          "ticker": "PAVE",
+          "ticker": "ARKG",
           "return": 54.8,
           "cagr": 9.2
         },
         {
-          "ticker": "ARKG",
-          "return": 49.7,
-          "cagr": 8.4
+          "ticker": "PAVE",
+          "return": 48.7,
+          "cagr": 8.3
         },
         {
           "ticker": "ARKF",
-          "return": 40.6,
-          "cagr": 7.1
+          "return": 47,
+          "cagr": 8
         },
         {
           "ticker": "ARKK",
-          "return": 37.2,
-          "cagr": 6.5
+          "return": 46.4,
+          "cagr": 7.9
         },
         {
           "ticker": "VNQ",
-          "return": 17.2,
-          "cagr": 3.2
+          "return": 16.4,
+          "cagr": 3.1
         },
         {
           "ticker": "LIT",
-          "return": 2.8,
+          "return": 3,
           "cagr": 0.6
         },
         {
           "ticker": "ICLN",
-          "return": -2.8,
-          "cagr": -0.6
+          "return": -4.4,
+          "cagr": -0.9
         }
       ]
     },
@@ -745,52 +745,52 @@
       "ranking": [
         {
           "ticker": "GDX",
-          "return": 117.7,
-          "cagr": 16.9
+          "return": 101.1,
+          "cagr": 15
         },
         {
           "ticker": "USO",
-          "return": 79.2,
-          "cagr": 12.4
-        },
-        {
-          "ticker": "SLV",
-          "return": 53.1,
-          "cagr": 8.9
+          "return": 75.4,
+          "cagr": 11.9
         },
         {
           "ticker": "IAU",
-          "return": 52.9,
-          "cagr": 8.9
+          "return": 46.4,
+          "cagr": 7.9
         },
         {
           "ticker": "GLD",
-          "return": 52.2,
-          "cagr": 8.8
+          "return": 45.8,
+          "cagr": 7.8
+        },
+        {
+          "ticker": "SLV",
+          "return": 40.6,
+          "cagr": 7.1
         },
         {
           "ticker": "HYG",
-          "return": 10.6,
-          "cagr": 2
+          "return": 10,
+          "cagr": 1.9
         },
         {
           "ticker": "SGOV",
-          "return": 9,
+          "return": 8.6,
           "cagr": 1.7
         },
         {
           "ticker": "SHY",
-          "return": 6,
-          "cagr": 1.2
-        },
-        {
-          "ticker": "BND",
-          "return": 3.7,
-          "cagr": 0.7
+          "return": 5.8,
+          "cagr": 1.1
         },
         {
           "ticker": "AGG",
           "return": 3.7,
+          "cagr": 0.7
+        },
+        {
+          "ticker": "BND",
+          "return": 3.6,
           "cagr": 0.7
         }
       ]
@@ -802,53 +802,53 @@
       "ranking": [
         {
           "ticker": "EWY",
-          "return": 118.3,
-          "cagr": 16.9
+          "return": 84.2,
+          "cagr": 13
         },
         {
           "ticker": "EWT",
-          "return": 89.1,
-          "cagr": 13.6
-        },
-        {
-          "ticker": "EWS",
-          "return": 45,
-          "cagr": 7.7
+          "return": 64.8,
+          "cagr": 10.5
         },
         {
           "ticker": "EWJ",
-          "return": 42.9,
-          "cagr": 7.4
+          "return": 39.2,
+          "cagr": 6.9
+        },
+        {
+          "ticker": "EWS",
+          "return": 35.2,
+          "cagr": 6.2
         },
         {
           "ticker": "EWH",
-          "return": 27.8,
-          "cagr": 5
-        },
-        {
-          "ticker": "EWM",
-          "return": 16.7,
-          "cagr": 3.2
+          "return": 21,
+          "cagr": 3.9
         },
         {
           "ticker": "VNM",
-          "return": 13,
-          "cagr": 2.5
+          "return": 13.5,
+          "cagr": 2.6
         },
         {
           "ticker": "INDA",
-          "return": 10.3,
-          "cagr": 2
+          "return": 10.8,
+          "cagr": 2.1
+        },
+        {
+          "ticker": "EWM",
+          "return": 9.7,
+          "cagr": 1.9
         },
         {
           "ticker": "THD",
-          "return": 9.4,
-          "cagr": 1.8
+          "return": 6.7,
+          "cagr": 1.3
         },
         {
           "ticker": "FXI",
-          "return": 6.6,
-          "cagr": 1.3
+          "return": 5.1,
+          "cagr": 1
         }
       ]
     },
@@ -859,38 +859,38 @@
       "ranking": [
         {
           "ticker": "EWI",
-          "return": 66.4,
-          "cagr": 10.8
+          "return": 60.1,
+          "cagr": 9.9
         },
         {
           "ticker": "EWU",
-          "return": 45.3,
-          "cagr": 7.8
+          "return": 36.4,
+          "cagr": 6.4
         },
         {
           "ticker": "EZU",
-          "return": 39,
-          "cagr": 6.8
-        },
-        {
-          "ticker": "VGK",
-          "return": 38.3,
-          "cagr": 6.7
-        },
-        {
-          "ticker": "EWG",
           "return": 35,
           "cagr": 6.2
         },
         {
+          "ticker": "VGK",
+          "return": 32.1,
+          "cagr": 5.7
+        },
+        {
+          "ticker": "EWG",
+          "return": 30.7,
+          "cagr": 5.5
+        },
+        {
           "ticker": "EWL",
-          "return": 34.2,
-          "cagr": 6.1
+          "return": 28.5,
+          "cagr": 5.2
         },
         {
           "ticker": "EWQ",
-          "return": 19.9,
-          "cagr": 3.7
+          "return": 14.3,
+          "cagr": 2.7
         }
       ]
     },
@@ -901,53 +901,53 @@
       "ranking": [
         {
           "ticker": "ACWI",
-          "return": 42.9,
-          "cagr": 7.4
+          "return": 40.2,
+          "cagr": 7
         },
         {
           "ticker": "VT",
-          "return": 42.1,
-          "cagr": 7.3
-        },
-        {
-          "ticker": "VXUS",
-          "return": 38.6,
-          "cagr": 6.8
-        },
-        {
-          "ticker": "IEFA",
-          "return": 38.3,
-          "cagr": 6.7
+          "return": 39.2,
+          "cagr": 6.9
         },
         {
           "ticker": "EEM",
-          "return": 38,
-          "cagr": 6.7
+          "return": 32.9,
+          "cagr": 5.9
+        },
+        {
+          "ticker": "IEFA",
+          "return": 32.8,
+          "cagr": 5.9
         },
         {
           "ticker": "IEMG",
-          "return": 37.4,
-          "cagr": 6.6
+          "return": 32.5,
+          "cagr": 5.8
+        },
+        {
+          "ticker": "VXUS",
+          "return": 32,
+          "cagr": 5.7
         },
         {
           "ticker": "EWW",
-          "return": 33.8,
-          "cagr": 6
-        },
-        {
-          "ticker": "VWO",
-          "return": 26.5,
+          "return": 26.3,
           "cagr": 4.8
         },
         {
+          "ticker": "VWO",
+          "return": 22.6,
+          "cagr": 4.2
+        },
+        {
           "ticker": "EWA",
-          "return": 25.8,
-          "cagr": 4.7
+          "return": 14.6,
+          "cagr": 2.8
         },
         {
           "ticker": "EWZ",
-          "return": 16.6,
-          "cagr": 3.1
+          "return": 10.7,
+          "cagr": 2.1
         }
       ]
     },
@@ -958,53 +958,53 @@
       "ranking": [
         {
           "ticker": "000660",
-          "return": 678,
-          "cagr": 50.9
+          "return": 652.8,
+          "cagr": 49.9
         },
         {
           "ticker": "005930",
-          "return": 156.5,
-          "cagr": 20.8
+          "return": 140.7,
+          "cagr": 19.3
         },
         {
           "ticker": "105560",
-          "return": 128.4,
-          "cagr": 18
+          "return": 108.6,
+          "cagr": 15.9
         },
         {
           "ticker": "069500",
-          "return": 113.5,
-          "cagr": 16.4
+          "return": 106.6,
+          "cagr": 15.7
         },
         {
           "ticker": "KS11",
-          "return": 77.5,
-          "cagr": 12.2
+          "return": 73.9,
+          "cagr": 11.7
         },
         {
           "ticker": "360750",
-          "return": 41.4,
-          "cagr": 7.2
-        },
-        {
-          "ticker": "068270",
-          "return": 39.2,
+          "return": 39.5,
           "cagr": 6.9
         },
         {
           "ticker": "005380",
-          "return": 34.2,
-          "cagr": 6.1
+          "return": 35.2,
+          "cagr": 6.2
+        },
+        {
+          "ticker": "068270",
+          "return": 34.8,
+          "cagr": 6.2
         },
         {
           "ticker": "000270",
-          "return": 17.3,
-          "cagr": 3.3
+          "return": 15,
+          "cagr": 2.8
         },
         {
           "ticker": "207940",
-          "return": -3.4,
-          "cagr": -0.7
+          "return": 1.3,
+          "cagr": 0.3
         }
       ]
     },
@@ -1015,53 +1015,53 @@
       "ranking": [
         {
           "ticker": "091160",
-          "return": 148.1,
-          "cagr": 20
+          "return": 144.7,
+          "cagr": 19.6
         },
         {
           "ticker": "390390",
-          "return": 134.9,
-          "cagr": 18.7
+          "return": 139.7,
+          "cagr": 19.2
         },
         {
           "ticker": "381180",
-          "return": 114.5,
-          "cagr": 16.5
+          "return": 123.8,
+          "cagr": 17.5
         },
         {
           "ticker": "102110",
-          "return": 113.7,
-          "cagr": 16.4
+          "return": 106.7,
+          "cagr": 15.7
         },
         {
           "ticker": "381170",
-          "return": 60.5,
+          "return": 60.8,
           "cagr": 10
         },
         {
           "ticker": "379810",
-          "return": 53,
-          "cagr": 8.9
+          "return": 55.2,
+          "cagr": 9.2
         },
         {
           "ticker": "133690",
-          "return": 52.5,
-          "cagr": 8.8
+          "return": 54.6,
+          "cagr": 9.1
         },
         {
           "ticker": "379800",
-          "return": 42,
-          "cagr": 7.3
+          "return": 40.2,
+          "cagr": 7
         },
         {
           "ticker": "229200",
-          "return": -10.4,
-          "cagr": -2.2
+          "return": -7.2,
+          "cagr": -1.5
         },
         {
           "ticker": "305540",
-          "return": -22,
-          "cagr": -4.9
+          "return": -16.7,
+          "cagr": -3.6
         }
       ]
     }
