@@ -1,210 +1,210 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-28",
   "goalAmount": 100000000,
   "rankings": {
     "1yr": {
       "with": [
         {
           "ticker": "MRNA",
-          "monthlyRequired": 2144000,
-          "totalInvested": 25728000
+          "monthlyRequired": 2456000,
+          "totalInvested": 29472000
         },
         {
           "ticker": "MRNY",
-          "monthlyRequired": 2997000,
-          "totalInvested": 35964000
-        },
-        {
-          "ticker": "OKTA",
-          "monthlyRequired": 4301000,
-          "totalInvested": 51612000
+          "monthlyRequired": 3618000,
+          "totalInvested": 43416000
         },
         {
           "ticker": "PANW",
-          "monthlyRequired": 4482000,
-          "totalInvested": 53784000
-        },
-        {
-          "ticker": "ETHA",
-          "monthlyRequired": 4513000,
-          "totalInvested": 54156000
-        },
-        {
-          "ticker": "GKOS",
-          "monthlyRequired": 4570000,
-          "totalInvested": 54840000
-        },
-        {
-          "ticker": "UBT",
-          "monthlyRequired": 4795000,
-          "totalInvested": 57540000
-        },
-        {
-          "ticker": "CRWD",
-          "monthlyRequired": 4866000,
-          "totalInvested": 58392000
-        },
-        {
-          "ticker": "SYRE",
-          "monthlyRequired": 5053000,
-          "totalInvested": 60636000
+          "monthlyRequired": 4525000,
+          "totalInvested": 54300000
         },
         {
           "ticker": "RBRK",
-          "monthlyRequired": 5069000,
-          "totalInvested": 60828000
+          "monthlyRequired": 4604000,
+          "totalInvested": 55248000
         },
         {
-          "ticker": "FIGS",
-          "monthlyRequired": 5279000,
-          "totalInvested": 63348000
+          "ticker": "ETHA",
+          "monthlyRequired": 4608000,
+          "totalInvested": 55296000
         },
         {
-          "ticker": "NET",
-          "monthlyRequired": 5360000,
-          "totalInvested": 64320000
+          "ticker": "OKTA",
+          "monthlyRequired": 4625000,
+          "totalInvested": 55500000
+        },
+        {
+          "ticker": "GKOS",
+          "monthlyRequired": 4706000,
+          "totalInvested": 56472000
+        },
+        {
+          "ticker": "BUG",
+          "monthlyRequired": 5134000,
+          "totalInvested": 61608000
         },
         {
           "ticker": "FTNT",
-          "monthlyRequired": 5374000,
-          "totalInvested": 64488000
+          "monthlyRequired": 5161000,
+          "totalInvested": 61932000
         },
         {
-          "ticker": "ZETA",
-          "monthlyRequired": 5395000,
-          "totalInvested": 64740000
-        },
-        {
-          "ticker": "TWST",
-          "monthlyRequired": 5417000,
-          "totalInvested": 65004000
+          "ticker": "UBT",
+          "monthlyRequired": 5208000,
+          "totalInvested": 62496000
         },
         {
           "ticker": "U",
-          "monthlyRequired": 5421000,
-          "totalInvested": 65052000
+          "monthlyRequired": 5284000,
+          "totalInvested": 63408000
         },
         {
-          "ticker": "ELF",
-          "monthlyRequired": 5533000,
-          "totalInvested": 66396000
+          "ticker": "CRWD",
+          "monthlyRequired": 5422000,
+          "totalInvested": 65064000
         },
         {
-          "ticker": "SDGR",
-          "monthlyRequired": 5569000,
-          "totalInvested": 66828000
+          "ticker": "FIGS",
+          "monthlyRequired": 5472000,
+          "totalInvested": 65664000
+        },
+        {
+          "ticker": "ZETA",
+          "monthlyRequired": 5502000,
+          "totalInvested": 66024000
+        },
+        {
+          "ticker": "TWST",
+          "monthlyRequired": 5567000,
+          "totalInvested": 66804000
+        },
+        {
+          "ticker": "NET",
+          "monthlyRequired": 5575000,
+          "totalInvested": 66900000
+        },
+        {
+          "ticker": "SYRE",
+          "monthlyRequired": 5578000,
+          "totalInvested": 66936000
         },
         {
           "ticker": "HACK",
-          "monthlyRequired": 5708000,
-          "totalInvested": 68496000
+          "monthlyRequired": 5737000,
+          "totalInvested": 68844000
         },
         {
-          "ticker": "DELL",
-          "monthlyRequired": 5868000,
-          "totalInvested": 70416000
+          "ticker": "RBLX",
+          "monthlyRequired": 5756000,
+          "totalInvested": 69072000
+        },
+        {
+          "ticker": "GTLB",
+          "monthlyRequired": 5759000,
+          "totalInvested": 69108000
         }
       ],
       "without": [
         {
           "ticker": "MRNA",
-          "monthlyRequired": 2144000,
-          "totalInvested": 25728000
+          "monthlyRequired": 2456000,
+          "totalInvested": 29472000
         },
         {
           "ticker": "MRNY",
-          "monthlyRequired": 2997000,
-          "totalInvested": 35964000
-        },
-        {
-          "ticker": "OKTA",
-          "monthlyRequired": 4301000,
-          "totalInvested": 51612000
+          "monthlyRequired": 3618000,
+          "totalInvested": 43416000
         },
         {
           "ticker": "PANW",
-          "monthlyRequired": 4482000,
-          "totalInvested": 53784000
-        },
-        {
-          "ticker": "ETHA",
-          "monthlyRequired": 4513000,
-          "totalInvested": 54156000
-        },
-        {
-          "ticker": "GKOS",
-          "monthlyRequired": 4570000,
-          "totalInvested": 54840000
-        },
-        {
-          "ticker": "CRWD",
-          "monthlyRequired": 4866000,
-          "totalInvested": 58392000
-        },
-        {
-          "ticker": "SYRE",
-          "monthlyRequired": 5053000,
-          "totalInvested": 60636000
+          "monthlyRequired": 4525000,
+          "totalInvested": 54300000
         },
         {
           "ticker": "RBRK",
-          "monthlyRequired": 5069000,
-          "totalInvested": 60828000
+          "monthlyRequired": 4604000,
+          "totalInvested": 55248000
         },
         {
-          "ticker": "FIGS",
-          "monthlyRequired": 5279000,
-          "totalInvested": 63348000
+          "ticker": "ETHA",
+          "monthlyRequired": 4608000,
+          "totalInvested": 55296000
         },
         {
-          "ticker": "NET",
-          "monthlyRequired": 5360000,
-          "totalInvested": 64320000
+          "ticker": "OKTA",
+          "monthlyRequired": 4625000,
+          "totalInvested": 55500000
+        },
+        {
+          "ticker": "GKOS",
+          "monthlyRequired": 4706000,
+          "totalInvested": 56472000
+        },
+        {
+          "ticker": "BUG",
+          "monthlyRequired": 5134000,
+          "totalInvested": 61608000
         },
         {
           "ticker": "FTNT",
-          "monthlyRequired": 5374000,
-          "totalInvested": 64488000
-        },
-        {
-          "ticker": "ZETA",
-          "monthlyRequired": 5395000,
-          "totalInvested": 64740000
-        },
-        {
-          "ticker": "TWST",
-          "monthlyRequired": 5417000,
-          "totalInvested": 65004000
+          "monthlyRequired": 5161000,
+          "totalInvested": 61932000
         },
         {
           "ticker": "U",
-          "monthlyRequired": 5421000,
-          "totalInvested": 65052000
+          "monthlyRequired": 5284000,
+          "totalInvested": 63408000
         },
         {
-          "ticker": "ELF",
-          "monthlyRequired": 5533000,
-          "totalInvested": 66396000
+          "ticker": "CRWD",
+          "monthlyRequired": 5422000,
+          "totalInvested": 65064000
         },
         {
-          "ticker": "SDGR",
-          "monthlyRequired": 5569000,
-          "totalInvested": 66828000
+          "ticker": "FIGS",
+          "monthlyRequired": 5472000,
+          "totalInvested": 65664000
+        },
+        {
+          "ticker": "ZETA",
+          "monthlyRequired": 5502000,
+          "totalInvested": 66024000
+        },
+        {
+          "ticker": "TWST",
+          "monthlyRequired": 5567000,
+          "totalInvested": 66804000
+        },
+        {
+          "ticker": "NET",
+          "monthlyRequired": 5575000,
+          "totalInvested": 66900000
+        },
+        {
+          "ticker": "SYRE",
+          "monthlyRequired": 5578000,
+          "totalInvested": 66936000
         },
         {
           "ticker": "HACK",
-          "monthlyRequired": 5708000,
-          "totalInvested": 68496000
+          "monthlyRequired": 5737000,
+          "totalInvested": 68844000
         },
         {
-          "ticker": "DELL",
-          "monthlyRequired": 5868000,
-          "totalInvested": 70416000
+          "ticker": "RBLX",
+          "monthlyRequired": 5756000,
+          "totalInvested": 69072000
         },
         {
-          "ticker": "CAKE",
-          "monthlyRequired": 5874000,
-          "totalInvested": 70488000
+          "ticker": "GTLB",
+          "monthlyRequired": 5759000,
+          "totalInvested": 69108000
+        },
+        {
+          "ticker": "SDGR",
+          "monthlyRequired": 6169000,
+          "totalInvested": 74028000
         }
       ]
     },
@@ -212,443 +212,453 @@
       "with": [
         {
           "ticker": "AXTI",
-          "monthlyRequired": 282000,
-          "totalInvested": 10152000
+          "monthlyRequired": 302000,
+          "totalInvested": 10872000
         },
         {
           "ticker": "BE",
-          "monthlyRequired": 322000,
-          "totalInvested": 11592000
+          "monthlyRequired": 337000,
+          "totalInvested": 12132000
         },
         {
           "ticker": "LITE",
-          "monthlyRequired": 478000,
-          "totalInvested": 17208000
+          "monthlyRequired": 453000,
+          "totalInvested": 16308000
         },
         {
           "ticker": "MRNA",
-          "monthlyRequired": 525000,
-          "totalInvested": 18900000
+          "monthlyRequired": 534000,
+          "totalInvested": 19224000
         },
         {
           "ticker": "MU",
-          "monthlyRequired": 566000,
-          "totalInvested": 20376000
-        },
-        {
-          "ticker": "000660",
-          "monthlyRequired": 646000,
-          "totalInvested": 23256000
-        },
-        {
-          "ticker": "RKLB",
-          "monthlyRequired": 655000,
-          "totalInvested": 23580000
+          "monthlyRequired": 560000,
+          "totalInvested": 20160000
         },
         {
           "ticker": "WDC",
-          "monthlyRequired": 689000,
-          "totalInvested": 24804000
+          "monthlyRequired": 629000,
+          "totalInvested": 22644000
         },
         {
-          "ticker": "GH",
-          "monthlyRequired": 741000,
-          "totalInvested": 26676000
+          "ticker": "RKLB",
+          "monthlyRequired": 681000,
+          "totalInvested": 24516000
         },
         {
           "ticker": "STX",
-          "monthlyRequired": 755000,
-          "totalInvested": 27180000
+          "monthlyRequired": 707000,
+          "totalInvested": 25452000
+        },
+        {
+          "ticker": "GH",
+          "monthlyRequired": 712000,
+          "totalInvested": 25632000
+        },
+        {
+          "ticker": "000660",
+          "monthlyRequired": 714000,
+          "totalInvested": 25704000
         },
         {
           "ticker": "SYRE",
-          "monthlyRequired": 766000,
-          "totalInvested": 27576000
-        },
-        {
-          "ticker": "RGTI",
-          "monthlyRequired": 785000,
-          "totalInvested": 28260000
-        },
-        {
-          "ticker": "LQDA",
-          "monthlyRequired": 834000,
-          "totalInvested": 30024000
-        },
-        {
-          "ticker": "MRNY",
-          "monthlyRequired": 835000,
-          "totalInvested": 30060000
+          "monthlyRequired": 769000,
+          "totalInvested": 27684000
         },
         {
           "ticker": "PLTR",
-          "monthlyRequired": 884000,
-          "totalInvested": 31824000
+          "monthlyRequired": 806000,
+          "totalInvested": 29016000
+        },
+        {
+          "ticker": "LQDA",
+          "monthlyRequired": 812000,
+          "totalInvested": 29232000
+        },
+        {
+          "ticker": "RGTI",
+          "monthlyRequired": 827000,
+          "totalInvested": 29772000
         },
         {
           "ticker": "FIGS",
-          "monthlyRequired": 895000,
-          "totalInvested": 32220000
+          "monthlyRequired": 881000,
+          "totalInvested": 31716000
+        },
+        {
+          "ticker": "MRNY",
+          "monthlyRequired": 908000,
+          "totalInvested": 32688000
         },
         {
           "ticker": "HUT",
-          "monthlyRequired": 926000,
-          "totalInvested": 33336000
-        },
-        {
-          "ticker": "CIEN",
-          "monthlyRequired": 942000,
-          "totalInvested": 33912000
-        },
-        {
-          "ticker": "AEHR",
-          "monthlyRequired": 975000,
-          "totalInvested": 35100000
+          "monthlyRequired": 958000,
+          "totalInvested": 34488000
         },
         {
           "ticker": "NET",
           "monthlyRequired": 985000,
           "totalInvested": 35460000
+        },
+        {
+          "ticker": "AEHR",
+          "monthlyRequired": 1002000,
+          "totalInvested": 36072000
+        },
+        {
+          "ticker": "APP",
+          "monthlyRequired": 1005000,
+          "totalInvested": 36180000
         }
       ],
       "without": [
         {
           "ticker": "AXTI",
-          "monthlyRequired": 282000,
-          "totalInvested": 10152000
+          "monthlyRequired": 302000,
+          "totalInvested": 10872000
         },
         {
           "ticker": "BE",
-          "monthlyRequired": 322000,
-          "totalInvested": 11592000
+          "monthlyRequired": 337000,
+          "totalInvested": 12132000
         },
         {
           "ticker": "LITE",
-          "monthlyRequired": 478000,
-          "totalInvested": 17208000
+          "monthlyRequired": 453000,
+          "totalInvested": 16308000
         },
         {
           "ticker": "MRNA",
-          "monthlyRequired": 525000,
-          "totalInvested": 18900000
+          "monthlyRequired": 534000,
+          "totalInvested": 19224000
         },
         {
           "ticker": "MU",
-          "monthlyRequired": 566000,
-          "totalInvested": 20376000
-        },
-        {
-          "ticker": "000660",
-          "monthlyRequired": 646000,
-          "totalInvested": 23256000
-        },
-        {
-          "ticker": "RKLB",
-          "monthlyRequired": 655000,
-          "totalInvested": 23580000
+          "monthlyRequired": 560000,
+          "totalInvested": 20160000
         },
         {
           "ticker": "WDC",
-          "monthlyRequired": 689000,
-          "totalInvested": 24804000
+          "monthlyRequired": 629000,
+          "totalInvested": 22644000
         },
         {
-          "ticker": "GH",
-          "monthlyRequired": 741000,
-          "totalInvested": 26676000
+          "ticker": "RKLB",
+          "monthlyRequired": 681000,
+          "totalInvested": 24516000
         },
         {
           "ticker": "STX",
-          "monthlyRequired": 755000,
-          "totalInvested": 27180000
+          "monthlyRequired": 707000,
+          "totalInvested": 25452000
+        },
+        {
+          "ticker": "GH",
+          "monthlyRequired": 712000,
+          "totalInvested": 25632000
+        },
+        {
+          "ticker": "000660",
+          "monthlyRequired": 714000,
+          "totalInvested": 25704000
         },
         {
           "ticker": "SYRE",
-          "monthlyRequired": 766000,
-          "totalInvested": 27576000
-        },
-        {
-          "ticker": "RGTI",
-          "monthlyRequired": 785000,
-          "totalInvested": 28260000
-        },
-        {
-          "ticker": "LQDA",
-          "monthlyRequired": 834000,
-          "totalInvested": 30024000
-        },
-        {
-          "ticker": "MRNY",
-          "monthlyRequired": 835000,
-          "totalInvested": 30060000
+          "monthlyRequired": 769000,
+          "totalInvested": 27684000
         },
         {
           "ticker": "PLTR",
-          "monthlyRequired": 884000,
-          "totalInvested": 31824000
+          "monthlyRequired": 806000,
+          "totalInvested": 29016000
+        },
+        {
+          "ticker": "LQDA",
+          "monthlyRequired": 812000,
+          "totalInvested": 29232000
+        },
+        {
+          "ticker": "RGTI",
+          "monthlyRequired": 827000,
+          "totalInvested": 29772000
         },
         {
           "ticker": "FIGS",
-          "monthlyRequired": 895000,
-          "totalInvested": 32220000
+          "monthlyRequired": 881000,
+          "totalInvested": 31716000
+        },
+        {
+          "ticker": "MRNY",
+          "monthlyRequired": 908000,
+          "totalInvested": 32688000
         },
         {
           "ticker": "HUT",
-          "monthlyRequired": 926000,
-          "totalInvested": 33336000
-        },
-        {
-          "ticker": "CIEN",
-          "monthlyRequired": 942000,
-          "totalInvested": 33912000
-        },
-        {
-          "ticker": "AEHR",
-          "monthlyRequired": 975000,
-          "totalInvested": 35100000
+          "monthlyRequired": 958000,
+          "totalInvested": 34488000
         },
         {
           "ticker": "NET",
           "monthlyRequired": 985000,
           "totalInvested": 35460000
+        },
+        {
+          "ticker": "AEHR",
+          "monthlyRequired": 1002000,
+          "totalInvested": 36072000
+        },
+        {
+          "ticker": "APP",
+          "monthlyRequired": 1005000,
+          "totalInvested": 36180000
         }
       ]
     },
     "5yr": {
       "with": [
         {
-          "ticker": "BE",
-          "monthlyRequired": 166000,
-          "totalInvested": 9960000
-        },
-        {
-          "ticker": "AXTI",
-          "monthlyRequired": 176000,
-          "totalInvested": 10560000
-        },
-        {
           "ticker": "PLTR",
-          "monthlyRequired": 194000,
-          "totalInvested": 11640000
+          "monthlyRequired": 168000,
+          "totalInvested": 10080000
+        },
+        {
+          "ticker": "BE",
+          "monthlyRequired": 170000,
+          "totalInvested": 10200000
         },
         {
           "ticker": "APP",
-          "monthlyRequired": 220000,
-          "totalInvested": 13200000
+          "monthlyRequired": 170000,
+          "totalInvested": 10200000
         },
         {
-          "ticker": "000660",
-          "monthlyRequired": 222000,
-          "totalInvested": 13320000
-        },
-        {
-          "ticker": "MU",
-          "monthlyRequired": 223000,
-          "totalInvested": 13380000
+          "ticker": "AXTI",
+          "monthlyRequired": 184000,
+          "totalInvested": 11040000
         },
         {
           "ticker": "LITE",
-          "monthlyRequired": 232000,
-          "totalInvested": 13920000
+          "monthlyRequired": 214000,
+          "totalInvested": 12840000
         },
         {
-          "ticker": "RKLB",
-          "monthlyRequired": 243000,
-          "totalInvested": 14580000
+          "ticker": "MU",
+          "monthlyRequired": 216000,
+          "totalInvested": 12960000
         },
         {
           "ticker": "WDC",
-          "monthlyRequired": 263000,
-          "totalInvested": 15780000
+          "monthlyRequired": 233000,
+          "totalInvested": 13980000
         },
         {
-          "ticker": "AAOI",
+          "ticker": "000660",
+          "monthlyRequired": 240000,
+          "totalInvested": 14400000
+        },
+        {
+          "ticker": "MOD",
+          "monthlyRequired": 240000,
+          "totalInvested": 14400000
+        },
+        {
+          "ticker": "RKLB",
+          "monthlyRequired": 242000,
+          "totalInvested": 14520000
+        },
+        {
+          "ticker": "LQDA",
           "monthlyRequired": 265000,
           "totalInvested": 15900000
         },
         {
-          "ticker": "LQDA",
-          "monthlyRequired": 275000,
-          "totalInvested": 16500000
-        },
-        {
-          "ticker": "VRT",
-          "monthlyRequired": 291000,
-          "totalInvested": 17460000
-        },
-        {
           "ticker": "STX",
-          "monthlyRequired": 295000,
-          "totalInvested": 17700000
+          "monthlyRequired": 270000,
+          "totalInvested": 16200000
         },
         {
           "ticker": "SYRE",
-          "monthlyRequired": 298000,
-          "totalInvested": 17880000
+          "monthlyRequired": 293000,
+          "totalInvested": 17580000
+        },
+        {
+          "ticker": "VRT",
+          "monthlyRequired": 305000,
+          "totalInvested": 18300000
+        },
+        {
+          "ticker": "AAOI",
+          "monthlyRequired": 328000,
+          "totalInvested": 19680000
         },
         {
           "ticker": "RGTI",
-          "monthlyRequired": 330000,
-          "totalInvested": 19800000
+          "monthlyRequired": 328000,
+          "totalInvested": 19680000
         },
         {
           "ticker": "DELL",
-          "monthlyRequired": 353000,
-          "totalInvested": 21180000
-        },
-        {
-          "ticker": "STRL",
-          "monthlyRequired": 372000,
-          "totalInvested": 22320000
+          "monthlyRequired": 345000,
+          "totalInvested": 20700000
         },
         {
           "ticker": "FTAI",
-          "monthlyRequired": 390000,
-          "totalInvested": 23400000
-        },
-        {
-          "ticker": "CRWD",
-          "monthlyRequired": 393000,
-          "totalInvested": 23580000
+          "monthlyRequired": 357000,
+          "totalInvested": 21420000
         },
         {
           "ticker": "ATI",
-          "monthlyRequired": 400000,
-          "totalInvested": 24000000
+          "monthlyRequired": 373000,
+          "totalInvested": 22380000
+        },
+        {
+          "ticker": "GH",
+          "monthlyRequired": 392000,
+          "totalInvested": 23520000
         }
       ],
       "without": [
         {
-          "ticker": "BE",
-          "monthlyRequired": 166000,
-          "totalInvested": 9960000
-        },
-        {
-          "ticker": "AXTI",
-          "monthlyRequired": 176000,
-          "totalInvested": 10560000
-        },
-        {
           "ticker": "PLTR",
-          "monthlyRequired": 194000,
-          "totalInvested": 11640000
+          "monthlyRequired": 168000,
+          "totalInvested": 10080000
+        },
+        {
+          "ticker": "BE",
+          "monthlyRequired": 170000,
+          "totalInvested": 10200000
         },
         {
           "ticker": "APP",
-          "monthlyRequired": 220000,
-          "totalInvested": 13200000
+          "monthlyRequired": 170000,
+          "totalInvested": 10200000
         },
         {
-          "ticker": "000660",
-          "monthlyRequired": 222000,
-          "totalInvested": 13320000
-        },
-        {
-          "ticker": "MU",
-          "monthlyRequired": 223000,
-          "totalInvested": 13380000
+          "ticker": "AXTI",
+          "monthlyRequired": 184000,
+          "totalInvested": 11040000
         },
         {
           "ticker": "LITE",
-          "monthlyRequired": 232000,
-          "totalInvested": 13920000
+          "monthlyRequired": 214000,
+          "totalInvested": 12840000
         },
         {
-          "ticker": "RKLB",
-          "monthlyRequired": 243000,
-          "totalInvested": 14580000
+          "ticker": "MU",
+          "monthlyRequired": 216000,
+          "totalInvested": 12960000
         },
         {
           "ticker": "WDC",
-          "monthlyRequired": 263000,
-          "totalInvested": 15780000
+          "monthlyRequired": 233000,
+          "totalInvested": 13980000
         },
         {
-          "ticker": "AAOI",
+          "ticker": "000660",
+          "monthlyRequired": 240000,
+          "totalInvested": 14400000
+        },
+        {
+          "ticker": "MOD",
+          "monthlyRequired": 240000,
+          "totalInvested": 14400000
+        },
+        {
+          "ticker": "RKLB",
+          "monthlyRequired": 242000,
+          "totalInvested": 14520000
+        },
+        {
+          "ticker": "LQDA",
           "monthlyRequired": 265000,
           "totalInvested": 15900000
         },
         {
-          "ticker": "LQDA",
-          "monthlyRequired": 275000,
-          "totalInvested": 16500000
-        },
-        {
-          "ticker": "VRT",
-          "monthlyRequired": 291000,
-          "totalInvested": 17460000
-        },
-        {
           "ticker": "STX",
-          "monthlyRequired": 295000,
-          "totalInvested": 17700000
+          "monthlyRequired": 270000,
+          "totalInvested": 16200000
         },
         {
           "ticker": "SYRE",
-          "monthlyRequired": 298000,
-          "totalInvested": 17880000
+          "monthlyRequired": 293000,
+          "totalInvested": 17580000
+        },
+        {
+          "ticker": "VRT",
+          "monthlyRequired": 305000,
+          "totalInvested": 18300000
+        },
+        {
+          "ticker": "AAOI",
+          "monthlyRequired": 328000,
+          "totalInvested": 19680000
         },
         {
           "ticker": "RGTI",
-          "monthlyRequired": 330000,
-          "totalInvested": 19800000
+          "monthlyRequired": 328000,
+          "totalInvested": 19680000
         },
         {
           "ticker": "DELL",
-          "monthlyRequired": 353000,
-          "totalInvested": 21180000
-        },
-        {
-          "ticker": "STRL",
-          "monthlyRequired": 372000,
-          "totalInvested": 22320000
+          "monthlyRequired": 345000,
+          "totalInvested": 20700000
         },
         {
           "ticker": "FTAI",
-          "monthlyRequired": 390000,
-          "totalInvested": 23400000
-        },
-        {
-          "ticker": "CRWD",
-          "monthlyRequired": 393000,
-          "totalInvested": 23580000
+          "monthlyRequired": 357000,
+          "totalInvested": 21420000
         },
         {
           "ticker": "ATI",
-          "monthlyRequired": 400000,
-          "totalInvested": 24000000
+          "monthlyRequired": 373000,
+          "totalInvested": 22380000
+        },
+        {
+          "ticker": "GH",
+          "monthlyRequired": 392000,
+          "totalInvested": 23520000
         }
       ]
     },
     "10yr": {
       "with": [
         {
+          "ticker": "MOD",
+          "monthlyRequired": 56000,
+          "totalInvested": 6720000
+        },
+        {
           "ticker": "NVDA",
           "monthlyRequired": 61000,
           "totalInvested": 7320000
         },
         {
           "ticker": "STRL",
-          "monthlyRequired": 63000,
-          "totalInvested": 7560000
+          "monthlyRequired": 66000,
+          "totalInvested": 7920000
         },
         {
           "ticker": "AEHR",
-          "monthlyRequired": 65000,
-          "totalInvested": 7800000
+          "monthlyRequired": 67000,
+          "totalInvested": 8040000
         },
         {
           "ticker": "MU",
-          "monthlyRequired": 70000,
-          "totalInvested": 8400000
+          "monthlyRequired": 68000,
+          "totalInvested": 8160000
         },
         {
-          "ticker": "000660",
-          "monthlyRequired": 70000,
-          "totalInvested": 8400000
+          "ticker": "FTAI",
+          "monthlyRequired": 71000,
+          "totalInvested": 8520000
         },
         {
           "ticker": "AMD",
+          "monthlyRequired": 72000,
+          "totalInvested": 8640000
+        },
+        {
+          "ticker": "000660",
           "monthlyRequired": 75000,
           "totalInvested": 9000000
         },
@@ -658,99 +668,99 @@
           "totalInvested": 9120000
         },
         {
-          "ticker": "FTAI",
-          "monthlyRequired": 78000,
-          "totalInvested": 9360000
+          "ticker": "STX",
+          "monthlyRequired": 79000,
+          "totalInvested": 9480000
+        },
+        {
+          "ticker": "ANET",
+          "monthlyRequired": 82000,
+          "totalInvested": 9840000
+        },
+        {
+          "ticker": "AVGO",
+          "monthlyRequired": 83000,
+          "totalInvested": 9960000
         },
         {
           "ticker": "DELL",
-          "monthlyRequired": 86000,
-          "totalInvested": 10320000
-        },
-        {
-          "ticker": "STX",
-          "monthlyRequired": 86000,
-          "totalInvested": 10320000
+          "monthlyRequired": 84000,
+          "totalInvested": 10080000
         },
         {
           "ticker": "NTRA",
-          "monthlyRequired": 89000,
-          "totalInvested": 10680000
+          "monthlyRequired": 88000,
+          "totalInvested": 10560000
         },
         {
-          "ticker": "LEU",
+          "ticker": "USD",
+          "monthlyRequired": 90000,
+          "totalInvested": 10800000
+        },
+        {
+          "ticker": "PANW",
           "monthlyRequired": 93000,
           "totalInvested": 11160000
         },
         {
-          "ticker": "ANET",
-          "monthlyRequired": 96000,
-          "totalInvested": 11520000
-        },
-        {
-          "ticker": "USD",
-          "monthlyRequired": 97000,
-          "totalInvested": 11640000
-        },
-        {
-          "ticker": "PANW",
-          "monthlyRequired": 99000,
-          "totalInvested": 11880000
-        },
-        {
           "ticker": "LITE",
-          "monthlyRequired": 102000,
-          "totalInvested": 12240000
+          "monthlyRequired": 94000,
+          "totalInvested": 11280000
         },
         {
-          "ticker": "AVGO",
-          "monthlyRequired": 103000,
-          "totalInvested": 12360000
+          "ticker": "ATI",
+          "monthlyRequired": 98000,
+          "totalInvested": 11760000
         },
         {
-          "ticker": "LLY",
-          "monthlyRequired": 103000,
-          "totalInvested": 12360000
+          "ticker": "LEU",
+          "monthlyRequired": 98000,
+          "totalInvested": 11760000
         },
         {
-          "ticker": "TSLA",
-          "monthlyRequired": 105000,
-          "totalInvested": 12600000
-        },
-        {
-          "ticker": "AXTI",
-          "monthlyRequired": 106000,
-          "totalInvested": 12720000
+          "ticker": "FTNT",
+          "monthlyRequired": 104000,
+          "totalInvested": 12480000
         }
       ],
       "without": [
         {
+          "ticker": "MOD",
+          "monthlyRequired": 56000,
+          "totalInvested": 6720000
+        },
+        {
           "ticker": "NVDA",
           "monthlyRequired": 61000,
           "totalInvested": 7320000
         },
         {
           "ticker": "STRL",
-          "monthlyRequired": 63000,
-          "totalInvested": 7560000
+          "monthlyRequired": 66000,
+          "totalInvested": 7920000
         },
         {
           "ticker": "AEHR",
-          "monthlyRequired": 65000,
-          "totalInvested": 7800000
+          "monthlyRequired": 67000,
+          "totalInvested": 8040000
         },
         {
           "ticker": "MU",
-          "monthlyRequired": 70000,
-          "totalInvested": 8400000
+          "monthlyRequired": 68000,
+          "totalInvested": 8160000
         },
         {
-          "ticker": "000660",
-          "monthlyRequired": 70000,
-          "totalInvested": 8400000
+          "ticker": "FTAI",
+          "monthlyRequired": 71000,
+          "totalInvested": 8520000
         },
         {
           "ticker": "AMD",
+          "monthlyRequired": 72000,
+          "totalInvested": 8640000
+        },
+        {
+          "ticker": "000660",
           "monthlyRequired": 75000,
           "totalInvested": 9000000
         },
@@ -760,67 +770,57 @@
           "totalInvested": 9120000
         },
         {
-          "ticker": "FTAI",
-          "monthlyRequired": 78000,
-          "totalInvested": 9360000
+          "ticker": "STX",
+          "monthlyRequired": 79000,
+          "totalInvested": 9480000
+        },
+        {
+          "ticker": "ANET",
+          "monthlyRequired": 82000,
+          "totalInvested": 9840000
+        },
+        {
+          "ticker": "AVGO",
+          "monthlyRequired": 83000,
+          "totalInvested": 9960000
         },
         {
           "ticker": "DELL",
-          "monthlyRequired": 86000,
-          "totalInvested": 10320000
-        },
-        {
-          "ticker": "STX",
-          "monthlyRequired": 86000,
-          "totalInvested": 10320000
+          "monthlyRequired": 84000,
+          "totalInvested": 10080000
         },
         {
           "ticker": "NTRA",
-          "monthlyRequired": 89000,
-          "totalInvested": 10680000
+          "monthlyRequired": 88000,
+          "totalInvested": 10560000
         },
         {
-          "ticker": "LEU",
+          "ticker": "PANW",
           "monthlyRequired": 93000,
           "totalInvested": 11160000
         },
         {
-          "ticker": "ANET",
-          "monthlyRequired": 96000,
-          "totalInvested": 11520000
-        },
-        {
-          "ticker": "PANW",
-          "monthlyRequired": 99000,
-          "totalInvested": 11880000
-        },
-        {
           "ticker": "LITE",
-          "monthlyRequired": 102000,
-          "totalInvested": 12240000
-        },
-        {
-          "ticker": "AVGO",
-          "monthlyRequired": 103000,
-          "totalInvested": 12360000
-        },
-        {
-          "ticker": "LLY",
-          "monthlyRequired": 103000,
-          "totalInvested": 12360000
-        },
-        {
-          "ticker": "TSLA",
-          "monthlyRequired": 105000,
-          "totalInvested": 12600000
-        },
-        {
-          "ticker": "AXTI",
-          "monthlyRequired": 106000,
-          "totalInvested": 12720000
+          "monthlyRequired": 94000,
+          "totalInvested": 11280000
         },
         {
           "ticker": "ATI",
+          "monthlyRequired": 98000,
+          "totalInvested": 11760000
+        },
+        {
+          "ticker": "LEU",
+          "monthlyRequired": 98000,
+          "totalInvested": 11760000
+        },
+        {
+          "ticker": "FTNT",
+          "monthlyRequired": 104000,
+          "totalInvested": 12480000
+        },
+        {
+          "ticker": "WDC",
           "monthlyRequired": 107000,
           "totalInvested": 12840000
         }
